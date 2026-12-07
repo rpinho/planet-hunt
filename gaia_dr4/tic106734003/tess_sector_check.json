@@ -1,0 +1,141 @@
+{
+  "target": {
+    "tic_id": "106734003",
+    "gaia_dr4_source_id": "5392615977420910336",
+    "gaia_candidate_id": "Gaia-TROI-01147",
+    "ra_deg": 160.602495,
+    "dec_deg": -40.575822
+  },
+  "checked_utc_date": "2026-12-07",
+  "source": "TESS MIT Operations sector pointing pages (https://tess.mit.edu/observations/sector-108/ through sector-121/) + MAST TESScut sector API",
+  "past_observed_sectors_mast": [9, 10, 36, 63, 90, 99, 100],
+  "cycle9_visibility": [
+    {
+      "sector": 108,
+      "dates": "2026-09-07 to 2026-10-05",
+      "status": "completed",
+      "on_24x24_fov": false,
+      "nearest_camera": 4,
+      "min_sep_deg": 47.38
+    },
+    {
+      "sector": 109,
+      "dates": "2026-10-05 to 2026-10-31",
+      "status": "completed",
+      "on_24x24_fov": false,
+      "nearest_camera": 4,
+      "min_sep_deg": 30.05
+    },
+    {
+      "sector": 110,
+      "dates": "2026-10-31 to 2026-11-26",
+      "status": "completed",
+      "on_24x24_fov": false,
+      "nearest_camera": 4,
+      "min_sep_deg": 12.40,
+      "cam_xy_deg": [-12.43, 2.07]
+    },
+    {
+      "sector": 111,
+      "dates": "2026-11-26 to 2026-12-22",
+      "status": "currently_observing",
+      "on_24x24_fov": true,
+      "camera": 4,
+      "boresight_ra_dec_roll": [165.26, -46.62, 163.54],
+      "min_sep_deg": 6.92,
+      "cam_xy_deg": [5.10, -4.72],
+      "ddt_eligible": false,
+      "note": "Currently observing; FFI transits are already being recorded and will become available via MAST/QLP."
+    },
+    {
+      "sector": 112,
+      "dates": "2026-12-22 to 2027-01-17",
+      "status": "upcoming_15d",
+      "on_24x24_fov": true,
+      "camera": 3,
+      "boresight_ra_dec_roll": [155.91, -44.47, 136.72],
+      "min_sep_deg": 5.21,
+      "cam_xy_deg": [0.00, -5.22],
+      "ddt_eligible": false,
+      "note": "Starts in 15 days (~2.1 weeks; late-DDT floor is 2 weeks) and falls near x_cam ~ 0.00 deg (vertical inter-CCD gap on Camera 3; verify exact pixel in Web TESS Viewing Tool)."
+    },
+    {
+      "sector": 113,
+      "dates": "2027-01-17 to 2027-02-13",
+      "status": "upcoming_41d",
+      "on_24x24_fov": true,
+      "camera": 2,
+      "boresight_ra_dec_roll": [158.30, -35.25, -61.36],
+      "min_sep_deg": 5.63,
+      "cam_xy_deg": [5.55, -1.03],
+      "ddt_eligible": true,
+      "note": "PRIME TESS DDT TARGET: squarely on Camera 2 silicon well clear of edges and inter-CCD gaps; starts in 41 days (5.9 weeks), right at the standard 6-week TESS DDT window for 2-minute / 20-second cadence SPOC photometry."
+    },
+    {
+      "sector": 114,
+      "dates": "2027-02-13 to 2027-03-14",
+      "status": "upcoming",
+      "on_24x24_fov": false,
+      "nearest_camera": 2,
+      "min_sep_deg": 16.88,
+      "cam_xy_deg": [-10.64, -13.75]
+    },
+    {
+      "sector": 115,
+      "dates": "2027-03-14 to 2027-04-12",
+      "status": "upcoming",
+      "on_24x24_fov": false,
+      "nearest_camera": 1,
+      "min_sep_deg": 44.36
+    },
+    {
+      "sector": 116,
+      "dates": "2027-04-12 to 2027-05-10",
+      "status": "upcoming",
+      "on_24x24_fov": false,
+      "nearest_camera": 1,
+      "min_sep_deg": 74.31
+    },
+    {
+      "sector": 117,
+      "dates": "2027-05-10 to 2027-06-07",
+      "status": "upcoming",
+      "on_24x24_fov": false,
+      "nearest_camera": 1,
+      "min_sep_deg": 83.24
+    },
+    {
+      "sector": 118,
+      "dates": "2027-06-07 to 2027-07-03",
+      "status": "upcoming",
+      "on_24x24_fov": false,
+      "nearest_camera": 1,
+      "min_sep_deg": 99.97
+    },
+    {
+      "sector": 119,
+      "dates": "2027-07-03 to 2027-07-29",
+      "status": "upcoming",
+      "on_24x24_fov": false,
+      "nearest_camera": 4,
+      "min_sep_deg": 117.71
+    },
+    {
+      "sector": 120,
+      "dates": "2027-07-29 to 2027-08-23",
+      "status": "upcoming",
+      "on_24x24_fov": false,
+      "nearest_camera": 4,
+      "min_sep_deg": 109.52
+    },
+    {
+      "sector": 121,
+      "dates": "2027-08-23 to 2027-09-19",
+      "status": "upcoming",
+      "on_24x24_fov": false,
+      "nearest_camera": 4,
+      "min_sep_deg": 104.42
+    }
+  ],
+  "ddt_verdict": "YES — Sector 113 (2027-01-17 to 2027-02-13, Camera 2, sep=5.63 deg, cam_xy=+5.55,-1.03 deg) is squarely on silicon and starts in 41 days (5.9 weeks), making it immediately actionable for a TESS DDT proposal for 2-min/20-s SPOC cadence. Sector 111 is currently observing in FFIs (Cam 4), and Sector 112 (starts 2026-12-22, Cam 3) is near the vertical inter-CCD gap (verify in Web TESS Viewing Tool)."
+}

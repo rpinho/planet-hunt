@@ -1,0 +1,92 @@
+{
+  "source_id": "5392615977420910336",
+  "tic_id": "106734003",
+  "ephemeris": {
+    "P_days": 8.143435957535484,
+    "P_err": 1.2618178080357942e-05,
+    "P_gaia": 8.143322475570033,
+    "T0_btjd": 3758.7494754315458,
+    "T0_err": 0.0011121639221742658,
+    "T14_hours": 4.681941324191724,
+    "T14_err_hours": 0.10179573726452162,
+    "T23_over_T14": 0.7051068018403099,
+    "T23_over_T14_err": 0.03246410130318761,
+    "depth_ppt": 6.177967506155749,
+    "depth_err_ppt": 0.14949044319252397,
+    "snr": 41.32683918930751,
+    "gaia_tref_btjd": 989.9841589842026,
+    "gaia_dt_hours": 0.06981875330893672,
+    "gaia_dphi": 0.00035723430949484696
+  },
+  "tesscut_sectors": [
+    {
+      "sector": 100,
+      "fits_sha256": "31752f5d928381d2154efb68b7017dfc69f582bda70069371cad72ccd1eedc3b",
+      "n_cadences": 10928,
+      "n_events": 3,
+      "event_losses_e_s": [
+        7.21,
+        8.11,
+        8.05
+      ],
+      "x_gaia": 5.852,
+      "y_gaia": 5.73,
+      "x_diff_mean": 5.925,
+      "y_diff_mean": 5.814,
+      "off_gaia_mean_px": 0.112,
+      "off_gaia_mean_arcsec": 2.35,
+      "off_gaia_med_px": 0.09,
+      "off_gaia_med_arcsec": 1.88,
+      "off_ref_px": 0.132,
+      "diff_snr": 34.3,
+      "null_trials": 74,
+      "null_exceed": 0
+    },
+    {
+      "sector": 90,
+      "fits_sha256": "ea6a1781d313b8f68b9d6f00f9df26b0356467d391046c3cb914d06060d216db",
+      "n_cadences": 11553,
+      "n_events": 3,
+      "event_losses_e_s": [
+        8.55,
+        9.53,
+        7.82
+      ],
+      "x_gaia": 5.215,
+      "y_gaia": 5.134,
+      "x_diff_mean": 5.2,
+      "y_diff_mean": 5.17,
+      "off_gaia_mean_px": 0.039,
+      "off_gaia_mean_arcsec": 0.83,
+      "off_gaia_med_px": 0.038,
+      "off_gaia_med_arcsec": 0.8,
+      "off_ref_px": 0.139,
+      "diff_snr": 30.4,
+      "null_trials": 62,
+      "null_exceed": 0
+    },
+    {
+      "sector": 63,
+      "fits_sha256": "1286fd5ced0e3d7f88a34e4f756f3c3c4a6195c21785ec5709fd8ed565328509",
+      "n_cadences": 10942,
+      "n_events": 3,
+      "event_losses_e_s": [
+        8.81,
+        8.93,
+        11.14
+      ],
+      "x_gaia": 5.252,
+      "y_gaia": 5.968,
+      "x_diff_mean": 5.316,
+      "y_diff_mean": 5.515,
+      "off_gaia_mean_px": 0.458,
+      "off_gaia_mean_arcsec": 9.62,
+      "off_gaia_med_px": 0.113,
+      "off_gaia_med_arcsec": 2.38,
+      "off_ref_px": 0.504,
+      "diff_snr": 53.1,
+      "null_trials": 0,
+      "null_exceed": null
+    }
+  ]
+}

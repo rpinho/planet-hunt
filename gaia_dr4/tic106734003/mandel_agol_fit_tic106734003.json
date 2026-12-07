@@ -1,0 +1,102 @@
+{
+  "source_id": "5392615977420910336",
+  "tic_id": "106734003",
+  "gaia_candidate_id": "Gaia-TROI-01147",
+  "ra_deg": 160.602495,
+  "dec_deg": -40.575822,
+  "sectors": [
+    {
+      "sector": 9,
+      "n_pts": 940,
+      "dt_s": 1800.0,
+      "oot_rms_ppm": 1091.0
+    },
+    {
+      "sector": 10,
+      "n_pts": 879,
+      "dt_s": 1800.0,
+      "oot_rms_ppm": 1301.2
+    },
+    {
+      "sector": 36,
+      "n_pts": 2606,
+      "dt_s": 600.0,
+      "oot_rms_ppm": 2345.9
+    },
+    {
+      "sector": 63,
+      "n_pts": 10322,
+      "dt_s": 200.0,
+      "oot_rms_ppm": 4080.2
+    },
+    {
+      "sector": 90,
+      "n_pts": 11131,
+      "dt_s": 200.0,
+      "oot_rms_ppm": 3995.8
+    },
+    {
+      "sector": 99,
+      "n_pts": 7145,
+      "dt_s": 200.0,
+      "oot_rms_ppm": 2667.3
+    },
+    {
+      "sector": 100,
+      "n_pts": 7845,
+      "dt_s": 200.0,
+      "oot_rms_ppm": 2604.5
+    }
+  ],
+  "ld_u1_u2": [
+    0.28,
+    0.29
+  ],
+  "contratio": 0.03665,
+  "free_fit": {
+    "chi2": 4980.42,
+    "dof": 4912,
+    "red_chi2": 1.0139,
+    "P_days": 8.1434387,
+    "P_err_days": 6.3e-06,
+    "T0_btjd": 3758.7483,
+    "T0_bjd_tdb": 2460758.7483,
+    "T0_err_days": 0.00086,
+    "k_obs": 0.07583,
+    "k_stat_err": 0.00193,
+    "k_ld_sys": 0.0007,
+    "k_corr": 0.07721,
+    "k_corr_err": 0.00209,
+    "depth_obs_ppm": 5750.3,
+    "depth_obs_err_ppm": 311.2,
+    "depth_corr_ppm": 5961.1,
+    "depth_corr_err_ppm": 322.6,
+    "a_over_rstar": 13.317,
+    "a_over_rstar_err": 1.741,
+    "b": 0.456,
+    "b_err": 0.229,
+    "T14_hr": 4.559,
+    "T14_err_hr": 0.198,
+    "T23_hr": 3.76,
+    "T23_err_hr": 0.519,
+    "rho_transit_cgs": 0.674,
+    "rho_transit_err_cgs": 0.237,
+    "Rp_rjup_tic": 0.877,
+    "Rp_rjup_tic_err": 0.048,
+    "Rp_rjup_dr4": 0.912,
+    "Rp_rjup_dr4_err": 0.033,
+    "snr": 18.5,
+    "secondary_0p5_ppm": 133.9,
+    "secondary_0p5_err_ppm": 101.5,
+    "secondary_0p5_snr": 1.32,
+    "gaia_epoch_residual_min": 7.24
+  },
+  "density_prior_fit": {
+    "a_over_rstar": 14.506,
+    "a_over_rstar_err": 0.625,
+    "b": 0.245,
+    "b_err": 0.169,
+    "k_obs": 0.07472,
+    "k_err": 0.0009
+  }
+}
