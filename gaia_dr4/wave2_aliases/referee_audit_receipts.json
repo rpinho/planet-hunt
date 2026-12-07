@@ -1,0 +1,204 @@
+{
+  "audit_date": "2026-12-07",
+  "candidates": {
+    "319294842": {
+      "source_id": "1995791420362112256",
+      "esa_id": "Gaia-TROI-00938",
+      "ra_icrs_deg": 350.427035,
+      "dec_icrs_deg": 54.109375,
+      "verdict": "HOLDS",
+      "prior_art_hits": {
+        "zenodo": 0,
+        "exofop_toi_ctoi": 0,
+        "nasa_ea": 0,
+        "cfa_vizier_30as": 0,
+        "binnenfeld26": 0
+      },
+      "gaia_dr4_rv": {
+        "N_transits": 52,
+        "N_robust": 51,
+        "rv_mean_robust_kms": -12.604,
+        "rv_std_dev_robust_kms": 3.202,
+        "rv_mean_of_errors_robust_kms": 3.515,
+        "rv_chisq_pvalue": 0.7384,
+        "rv_uwe": 16.373,
+        "rv_uwe_robust": 0.938,
+        "K_3sig_errsub_kms": 3.99,
+        "Mc_3sig_errsub_Mjup": 42.6,
+        "K_3sig_conservative_kms": 6.37,
+        "Mc_3sig_conservative_Mjup": 69.2
+      },
+      "local_linear_sap_audit": {
+        "n_full_transits": 10,
+        "depth_ppm": 5589.6,
+        "depth_err_ppm": 190.6,
+        "odd_ppm": 5629.6,
+        "odd_err_ppm": 292.4,
+        "even_ppm": 5560.1,
+        "even_err_ppm": 251.5,
+        "odd_even_sigma": 0.18,
+        "sec05_ppm": 81.4,
+        "sec05_err_ppm": 162.1,
+        "sec05_sigma": 0.5
+      },
+      "neighbor_exclusion": {
+        "neighbor_source_id": "1995791416061465856",
+        "neighbor_sep_arcsec": 18.54,
+        "local_oot_3sec_vec_mean_arcsec": [
+          1.95,
+          -2.7
+        ],
+        "local_oot_3sec_sep_target_arcsec": 3.33,
+        "local_oot_3sec_sep_neighbor_arcsec": 18.65,
+        "proj_along_target_to_neighbor_arcsec": 0.19,
+        "proj_err_arcsec": 0.92,
+        "neighbor_exclusion_sigma": 20.0
+      },
+      "tess_visibility": {
+        "historical_sectors": [
+          17,
+          24,
+          57,
+          77,
+          84
+        ],
+        "cycle9_S108_S121": [],
+        "cycle10_sectors": [
+          122,
+          123,
+          129
+        ]
+      }
+    },
+    "205067995": {
+      "source_id": "4158814874212256384",
+      "esa_id": "Gaia-TROI-01053",
+      "ra_icrs_deg": 271.844134,
+      "dec_icrs_deg": -8.740365,
+      "gal_l_deg": 20.08,
+      "gal_b_deg": 5.67,
+      "verdict": "HOLDS WITH CAVEATS",
+      "prior_art_hits": {
+        "zenodo": 0,
+        "exofop_toi_ctoi": 0,
+        "nasa_ea": 0,
+        "cfa_vizier_30as": 0,
+        "binnenfeld26": 0
+      },
+      "gaia_dr4_rv": {
+        "N_transits": 38,
+        "N_robust": 38,
+        "rv_mean_robust_kms": -40.388,
+        "rv_std_dev_robust_kms": 1.966,
+        "rv_mean_of_errors_robust_kms": 1.765,
+        "rv_chisq_pvalue": 0.2465,
+        "rv_uwe": 1.073,
+        "rv_uwe_robust": 1.073,
+        "rv_template_teff_K": 5750.0,
+        "rv_template_logg": 4.0,
+        "K_3sig_errsub_kms": 3.35,
+        "Mc_3sig_errsub_Mjup": 22.2,
+        "K_3sig_conservative_kms": 4.18,
+        "Mc_3sig_conservative_Mjup": 27.8
+      },
+      "local_linear_sap_audit": {
+        "n_transits": 9,
+        "depth_ppm": 8216.1,
+        "depth_err_ppm": 184.9,
+        "odd_ppm": 8210.5,
+        "odd_err_ppm": 250.8,
+        "even_ppm": 8222.7,
+        "even_err_ppm": 273.8,
+        "odd_even_sigma": -0.03,
+        "red_noise_beta": 1.53,
+        "sec05_scaled_ppm": 458.0,
+        "sec05_scaled_err_ppm": 292.0,
+        "sec05_scaled_sigma": 1.57
+      },
+      "reddening_stellar_audit": {
+        "galactic_lb": [
+          20.08,
+          5.67
+        ],
+        "d_pc": 285.47,
+        "DM": 7.278,
+        "MK_uncorr": 2.461,
+        "colors": {
+          "BP-RP": 1.716,
+          "V-K": 3.636,
+          "J-K": 0.672,
+          "J-H": 0.47,
+          "H-K": 0.202
+        },
+        "model_5657K": {
+          "Av_BPRP": 2.11,
+          "Av_JK": 1.71,
+          "Av_VK": 2.3,
+          "Av_mean": 2.04,
+          "MK0": 2.229,
+          "L_Lsun": 2.538,
+          "R_Rsun": 1.659,
+          "Rp_Rjup": 1.513,
+          "rho_star_1.0Msun": 0.309,
+          "rho_star_1.1Msun": 0.339
+        },
+        "model_4626K": {
+          "Av_BPRP": 0.88,
+          "MK0": 2.361,
+          "L_Lsun": 1.293,
+          "R_Rsun": 1.771,
+          "Rp_Rjup": 1.615,
+          "rho_star_1.0Msun": 0.254
+        }
+      },
+      "secondary_physics_models": {
+        "HJ_low_albedo_full_redist (Ag=0.1, f=0.25)": {
+          "T_day_K": 1643.5,
+          "dep_refl_ppm": 27.8,
+          "dep_therm_ppm": 3.6,
+          "dep_tot_ppm": 31.4
+        },
+        "HJ_mid_albedo_day_only (Ag=0.2, f=0.67)": {
+          "T_day_K": 2100.2,
+          "dep_refl_ppm": 55.6,
+          "dep_therm_ppm": 36.1,
+          "dep_tot_ppm": 91.7
+        },
+        "HJ_max_albedo_day_only (Ag=0.5, f=0.67, AB=0.0)": {
+          "T_day_K": 2156.2,
+          "dep_refl_ppm": 139.1,
+          "dep_therm_ppm": 44.8,
+          "dep_tot_ppm": 184.0
+        },
+        "L0/M8V_2500K": {
+          "dep_therm_ppm": 139.5
+        },
+        "M6V_2800K": {
+          "dep_therm_ppm": 301.9
+        },
+        "M5V_3000K": {
+          "dep_therm_ppm": 465.3
+        },
+        "M4V_3200K": {
+          "dep_therm_ppm": 681.0
+        }
+      },
+      "tess_visibility": {
+        "historical_sectors": [
+          80
+        ],
+        "cycle9_ddt_sector": {
+          "sector": 118,
+          "camera": 1,
+          "ccd": 4,
+          "col": 515.3,
+          "row": 1539.4,
+          "approx_date": "2027-06"
+        },
+        "cycle10_sectors": [
+          132
+        ]
+      }
+    }
+  }
+}

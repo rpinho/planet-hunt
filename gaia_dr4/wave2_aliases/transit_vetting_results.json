@@ -1,0 +1,168 @@
+{
+  "319294842": {
+    "tic_id": "319294842",
+    "source_id": "1995791420362112256",
+    "esa_id": "Gaia-TROI-00938",
+    "sectors": [
+      17,
+      24,
+      57,
+      77,
+      84
+    ],
+    "n_cadences": 29618,
+    "span_days": 1844.12,
+    "fit": {
+      "chi2": 2865.9,
+      "dof": 2942,
+      "red_chi2": 0.974,
+      "P": 9.4645021,
+      "eP": 2.29e-05,
+      "T0": 3404.53152,
+      "eT0": 0.00246,
+      "k_obs": 0.0764,
+      "ek_obs": 0.00346,
+      "k_dil": 0.09791,
+      "ek_dil": 0.00443,
+      "dep_obs_ppm": 5836.4,
+      "dep_dil_ppm": 9587.2,
+      "a_rs": 12.05,
+      "e_a_rs": 2.29,
+      "b": 0.723,
+      "e_b": 0.128,
+      "T14_hr": 4.796,
+      "T23_hr": 3.454,
+      "rho_tr": 0.369,
+      "e_rho_tr": 0.21,
+      "rho_star": 0.3895,
+      "Rp_Rjup": 1.31,
+      "e_Rp_Rjup": 0.091,
+      "odd_ppt": 6.248,
+      "even_ppt": 5.26,
+      "oe_sig": 2.6,
+      "sec05_ppm": 112.2,
+      "sec05_err_ppm": 148.8,
+      "sec05_sig": 0.75,
+      "max_sec": [
+        2.48,
+        0.575,
+        410.0
+      ],
+      "ellip_ppm": 22.3,
+      "refl_ppm": 4.8,
+      "oe_sig_local_linear_referee": 0.18
+    },
+    "tesscut": [
+      {
+        "sector": 57,
+        "n_events": 2,
+        "off_px": 0.252,
+        "off_arcsec": 5.28,
+        "diff_snr": 15.3
+      },
+      {
+        "sector": 77,
+        "n_events": 1,
+        "off_px": 0.288,
+        "off_arcsec": 6.05,
+        "diff_snr": 6.0
+      },
+      {
+        "sector": 84,
+        "n_events": 2,
+        "off_px": 0.226,
+        "off_arcsec": 4.74,
+        "diff_snr": 20.0
+      }
+    ],
+    "cfa_vizier": {
+      "VSX": 0,
+      "TESS-EB": 0,
+      "Gaia-DR3-EB": 0,
+      "ASAS-SN": 0,
+      "Guerrero21-TOI": 0
+    },
+    "plot": "tic319294842_transit_vetting.png",
+    "ra_icrs_deg": 350.427035,
+    "dec_icrs_deg": 54.109375,
+    "verdict": "HOLDS"
+  },
+  "205067995": {
+    "tic_id": "205067995",
+    "source_id": "4158814874212256384",
+    "esa_id": "Gaia-TROI-01053",
+    "sectors": [
+      80
+    ],
+    "n_cadences": 7405,
+    "span_days": 26.38,
+    "fit": {
+      "chi2": 2664.9,
+      "dof": 2541,
+      "red_chi2": 1.049,
+      "P": 2.3488211,
+      "eP": 0.000193,
+      "T0": 3496.46091,
+      "eT0": 0.00073,
+      "k_obs": 0.09374,
+      "ek_obs": 0.00292,
+      "k_dil": 0.09374,
+      "ek_dil": 0.00292,
+      "dep_obs_ppm": 8788.0,
+      "dep_dil_ppm": 8788.0,
+      "a_rs": 5.62,
+      "e_a_rs": 0.52,
+      "b": 0.771,
+      "e_b": 0.052,
+      "T14_hr": 2.51,
+      "T23_hr": 1.538,
+      "rho_tr": 0.608,
+      "e_rho_tr": 0.17,
+      "rho_star": null,
+      "Rp_Rjup": 1.827,
+      "e_Rp_Rjup": 0.191,
+      "odd_ppt": 7.88,
+      "even_ppt": 8.109,
+      "oe_sig": -0.59,
+      "sec05_ppm": 458.0,
+      "sec05_err_ppm": 190.8,
+      "sec05_sig": 2.4,
+      "max_sec": [
+        3.42,
+        0.705,
+        728.0
+      ],
+      "ellip_ppm": 69.3,
+      "refl_ppm": 74.2,
+      "Rp_Rjup_DR3_GSPPhot": 1.36,
+      "Rp_Rjup_reddened_2MASS_Gaia": 1.51,
+      "Rp_Rjup_cool_4626K": 1.61,
+      "sec05_rednoise_beta": 1.53,
+      "sec05_err_rednoise_ppm": 292.0,
+      "sec05_sig_rednoise": 1.57,
+      "oe_sig_local_linear_referee": -0.03
+    },
+    "tesscut": [
+      {
+        "sector": 80,
+        "n_events": 7,
+        "off_px": 0.018,
+        "off_arcsec": 0.38,
+        "diff_snr": 30.6
+      }
+    ],
+    "cfa_vizier": {
+      "VSX": 0,
+      "TESS-EB": 0,
+      "Gaia-DR3-EB": 0,
+      "ASAS-SN": 0,
+      "Guerrero21-TOI": 0
+    },
+    "plot": "tic205067995_transit_vetting.png",
+    "ra_icrs_deg": 271.844134,
+    "dec_icrs_deg": -8.740365,
+    "gal_l_deg": 20.08,
+    "gal_b_deg": 5.67,
+    "verdict": "HOLDS WITH CAVEATS"
+  }
+}
