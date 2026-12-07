@@ -1,0 +1,296 @@
+{
+  "SDSS_J023012.18-010106.8": {
+    "comoving": [
+      {
+        "source_id": 2499706292378631040,
+        "ra": 37.55105691276825,
+        "dec": -1.0185647235243858,
+        "parallax": 7.612412998991224,
+        "parallax_error": 0.012978026,
+        "pmra": 59.46253778656413,
+        "pmdec": -2.1672581567659006,
+        "phot_g_mean_mag": 11.736994,
+        "bp_rp": 1.4217291,
+        "ruwe": null,
+        "radial_velocity": 38.733955,
+        "sep_arcsec": 0.0
+      },
+      {
+        "source_id": 2499706288084200832,
+        "ra": 37.551464380493904,
+        "dec": -1.0194326623587726,
+        "parallax": 7.71095440781898,
+        "parallax_error": 0.091216385,
+        "pmra": 56.05223050763452,
+        "pmdec": -1.5002052937865455,
+        "phot_g_mean_mag": 12.044107,
+        "bp_rp": 1.3555365,
+        "ruwe": 7.351167,
+        "radial_velocity": 34.215305,
+        "sep_arcsec": 3.451675902889362
+      }
+    ],
+    "mult": [
+      {
+        "source_id": 2499706292378631040,
+        "solution_type": "OrbitalAlternativeMultiple",
+        "period": 1427.2047986260404,
+        "period_error": 11.767682,
+        "eccentricity": 0.20322692105893245,
+        "period2": 15.059098672857687,
+        "period2_error": 0.008234938,
+        "eccentricity2": 0.5262326603335796,
+        "semi_major_axis": 4.102636631415887,
+        "semi_major_axis2": 0.2188075280740499,
+        "semi_amplitude_primary": null,
+        "semi_amplitude_primary2": null,
+        "acceleration_ra": null,
+        "acceleration_dec": null,
+        "significance": 3.2752469,
+        "gof": null,
+        "flags": 0
+      }
+    ],
+    "two": [
+      {
+        "source_id": 2499706288084200832,
+        "solution_type": "SB1",
+        "period": 307.33173627802324,
+        "period_error": 1.5252993,
+        "eccentricity": 0.5850180355487637,
+        "semi_major_axis": null,
+        "semi_amplitude_primary": 5.526422710091702,
+        "mass_function": [
+          0.0028663434,
+          NaN
+        ],
+        "significance": 7.6272397,
+        "gof": -0.45297265,
+        "flags": 0
+      },
+      {
+        "source_id": 2499706292378631040,
+        "solution_type": "Orbital",
+        "period": 1394.3768207592766,
+        "period_error": 15.160752,
+        "eccentricity": 0.19524608493535625,
+        "semi_major_axis": 4.127746272349246,
+        "semi_amplitude_primary": null,
+        "mass_function": null,
+        "significance": 76.58793,
+        "gof": 19.316916,
+        "flags": 1
+      },
+      {
+        "source_id": 2499706292378631040,
+        "solution_type": "SB1",
+        "period": 15.064277641802464,
+        "period_error": 0.0029549187,
+        "eccentricity": 0.12588392554481,
+        "semi_major_axis": null,
+        "semi_amplitude_primary": 13.04757536101279,
+        "mass_function": [
+          0.0033839599,
+          NaN
+        ],
+        "significance": 14.349327,
+        "gof": 3.3722765,
+        "flags": 0
+      },
+      {
+        "source_id": 2499706288084200832,
+        "solution_type": "OrbitalAlternative",
+        "period": 306.99002145271766,
+        "period_error": 0.082954235,
+        "eccentricity": 0.57032294600763,
+        "semi_major_axis": 2.007661681442807,
+        "semi_amplitude_primary": null,
+        "mass_function": null,
+        "significance": 121.40907,
+        "gof": null,
+        "flags": 0
+      }
+    ],
+    "masses": [
+      {
+        "source_id": 2499706292378631040,
+        "m1": 1.1075084,
+        "m1_lower": 1.069616,
+        "m1_upper": 1.172532,
+        "m2": null,
+        "m2_lower": 0.25850207,
+        "m2_upper": 0.27329347,
+        "fluxratio": null,
+        "combination_method": "ORBITAL_M1"
+      },
+      {
+        "source_id": 2499706292378631040,
+        "m1": 0.90210426,
+        "m1_lower": 0.88549495,
+        "m1_upper": 0.9190208,
+        "m2": 0.2054041,
+        "m2_lower": 0.17179804,
+        "m2_upper": 0.2671527,
+        "fluxratio": -0.04320852,
+        "combination_method": "ORBITAL_SB1_M1"
+      },
+      {
+        "source_id": 2499706288084200832,
+        "m1": 0.79261816,
+        "m1_lower": 0.78178513,
+        "m1_upper": 0.80362374,
+        "m2": 0.32463852,
+        "m2_lower": 0.27358314,
+        "m2_upper": 0.3800248,
+        "fluxratio": 0.0074297753,
+        "combination_method": "ORBITAL_SB1_M1"
+      }
+    ],
+    "ebs": [],
+    "n_field_05deg": 0,
+    "sep_ab": 3.451675902889362,
+    "p_chance": 3.677181030428115e-06
+  },
+  "WDS_21179+2630": {
+    "comoving": [
+      {
+        "source_id": 1847647479943626752,
+        "ra": 319.747457172711,
+        "dec": 26.55205837349114,
+        "parallax": 6.020524541013373,
+        "parallax_error": 0.017486908,
+        "pmra": -7.261106205999748,
+        "pmdec": -42.90803228661469,
+        "phot_g_mean_mag": 12.037732,
+        "bp_rp": 1.0675936,
+        "ruwe": null,
+        "radial_velocity": -42.511158,
+        "sep_arcsec": 0.0
+      },
+      {
+        "source_id": 1847647484240503808,
+        "ra": 319.74625356032556,
+        "dec": 26.550862325842022,
+        "parallax": 6.046649559668947,
+        "parallax_error": 0.01802032,
+        "pmra": -6.2725973026892445,
+        "pmdec": -43.51195137786945,
+        "phot_g_mean_mag": 11.486803,
+        "bp_rp": 0.92936516,
+        "ruwe": null,
+        "radial_velocity": -40.34214,
+        "sep_arcsec": 5.793373257258455
+      }
+    ],
+    "mult": [
+      {
+        "source_id": 1847647484240503808,
+        "solution_type": "OrbitalAlternativeJerk",
+        "period": 41.12021788642702,
+        "period_error": 0.057856854,
+        "eccentricity": 0.2958628435800544,
+        "period2": null,
+        "period2_error": null,
+        "eccentricity2": null,
+        "semi_major_axis": 0.1553535945590056,
+        "semi_major_axis2": null,
+        "semi_amplitude_primary": null,
+        "semi_amplitude_primary2": null,
+        "acceleration_ra": 0.05866324687207792,
+        "acceleration_dec": -0.7667140226281792,
+        "significance": 7.503468,
+        "gof": null,
+        "flags": 0
+      },
+      {
+        "source_id": 1847647479943626752,
+        "solution_type": "OrbitalAlternativeMultiple",
+        "period": 686.0065666194217,
+        "period_error": 1.2971858,
+        "eccentricity": 0.07366719621771604,
+        "period2": 9.353417570412844,
+        "period2_error": 0.0047545377,
+        "eccentricity2": 0.08818645338915601,
+        "semi_major_axis": 1.3154846644002525,
+        "semi_major_axis2": 0.08937598198662478,
+        "semi_amplitude_primary": null,
+        "semi_amplitude_primary2": null,
+        "acceleration_ra": null,
+        "acceleration_dec": null,
+        "significance": 8.08853,
+        "gof": null,
+        "flags": 0
+      }
+    ],
+    "two": [
+      {
+        "source_id": 1847647479943626752,
+        "solution_type": "Orbital",
+        "period": 682.4829253589937,
+        "period_error": 1.7817296,
+        "eccentricity": 0.07722842242602473,
+        "semi_major_axis": 1.3085678190187562,
+        "semi_amplitude_primary": null,
+        "mass_function": null,
+        "significance": 75.94698,
+        "gof": 10.967218,
+        "flags": 1
+      },
+      {
+        "source_id": 1847647479943626752,
+        "solution_type": "SB1",
+        "period": 9.363976158682087,
+        "period_error": 0.0025127195,
+        "eccentricity": 0.28952170463952775,
+        "semi_major_axis": null,
+        "semi_amplitude_primary": 13.682182833653473,
+        "mass_function": [
+          0.0021786578,
+          NaN
+        ],
+        "significance": 17.626932,
+        "gof": 0.63802,
+        "flags": 0
+      }
+    ],
+    "masses": [
+      {
+        "source_id": 1847647484240503808,
+        "m1": 0.850184,
+        "m1_lower": 0.7252366,
+        "m1_upper": 0.867464,
+        "m2": null,
+        "m2_lower": 0.09207884,
+        "m2_upper": 0.7439716,
+        "fluxratio": null,
+        "combination_method": "ORBITAL_M1"
+      },
+      {
+        "source_id": 1847647479943626752,
+        "m1": 0.88765234,
+        "m1_lower": 0.8722238,
+        "m1_upper": 0.9030011,
+        "m2": null,
+        "m2_lower": 0.14303817,
+        "m2_upper": 0.1474303,
+        "fluxratio": null,
+        "combination_method": "ORBITAL_M1"
+      },
+      {
+        "source_id": 1847647479943626752,
+        "m1": 0.7650688,
+        "m1_lower": 0.7527758,
+        "m1_upper": 0.7764655,
+        "m2": 0.12258349,
+        "m2_lower": 0.114709,
+        "m2_upper": 0.13039088,
+        "fluxratio": -0.036532205,
+        "combination_method": "ORBITAL_SB1_M1"
+      }
+    ],
+    "ebs": [],
+    "n_field_05deg": 0,
+    "sep_ab": 5.793373257258455,
+    "p_chance": 1.0359004227752299e-05
+  }
+}

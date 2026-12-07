@@ -1,0 +1,120 @@
+{
+  "release": "Gaia DR4 Wave 3 Discovery Release",
+  "date": "2026-12-07",
+  "headline": {
+    "name": "SDSS J023012.18-010106.8",
+    "xray_counterpart": "2XMM J023012.1-010105",
+    "verdict": "HOLDS",
+    "classification": "Uncataloged 5-star ((Aa+Ab)+Ac)+(Ba+Bb) hierarchical quintuple",
+    "distance_pc": 131.4,
+    "distance_ly": 429,
+    "separation_arcsec": 3.45,
+    "projected_separation_au": 453.0,
+    "components": {
+      "A": {
+        "source_id": 2499706292378631040,
+        "in_gaia_dr3_nss": false,
+        "outer_orbit_days": 1394.38,
+        "outer_orbit_sig": 76.59,
+        "inner_sb1_days": 15.0643,
+        "inner_sb1_sig": 14.35,
+        "orb_alt_mult_jitter_mas": 0.032,
+        "masses_msun": {
+          "Aa": 0.902,
+          "Ab": 0.205,
+          "Aab_outer": 1.108,
+          "Ac": 0.266
+        }
+      },
+      "B": {
+        "source_id": 2499706288084200832,
+        "orbit_days": 306.99,
+        "orbit_sig": 121.41,
+        "sb1_days": 307.33,
+        "sb1_sig": 7.63,
+        "masses_msun": {
+          "Ba": 0.793,
+          "Bb": 0.325
+        }
+      }
+    },
+    "total_mass_msun": 2.491,
+    "physics_checks": {
+      "ma01_p_out_over_p_in": 92.6,
+      "ma01_p_crit_over_p_in": 7.9,
+      "ma01_stability_margin": 11.8,
+      "delta_v_tan_kms": 2.17,
+      "v_esc_proj_kms": 3.12,
+      "k_aab_kms": 4.13,
+      "p_chance_5d_upper_limit": 2.3e-07
+    },
+    "prior_art": {
+      "tokovinin_msc_hits": 0,
+      "wds_hits": 0,
+      "zenodo_hits": 0,
+      "arxiv_hits": 0
+    }
+  },
+  "secondary_co_headlines": [
+    {
+      "name": "WDS 21179+2630",
+      "alias": "TYC 2194-1084-1",
+      "verdict": "HOLDS WITH CAVEATS",
+      "classification": "Confirmed 5-star quintuple & 6-star sextuple candidate",
+      "distance_pc": 165.4,
+      "separation_arcsec": 5.79,
+      "projected_separation_au": 958.0,
+      "source_ids": {
+        "A": 1847647484240503808,
+        "B": 1847647479943626752
+      },
+      "component_b_ma01_margin": 12.7,
+      "component_a_accel_dec_mas_yr2": -0.767,
+      "tidal_accel_from_b_mas_yr2": 0.00027,
+      "tidal_ratio": 2800,
+      "p_chance_5d": 6.47e-07,
+      "caveat": "Component A DR3 4.36 d SB1 disappeared in DR4; 6th star rests solely on DR4 OrbitalAlternativeJerk (P=41.12 d, sig=7.50, jitter=0.052 mas) without DR4 SB1 confirmation."
+    },
+    {
+      "name": "EGGR 199",
+      "aliases": [
+        "WD 1756+827",
+        "LHS 56",
+        "Gliese 9610",
+        "Gaia-ASOI-02222"
+      ],
+      "verdict": "HOLDS WITH CAVEATS",
+      "classification": "Nearby DA white dwarf 2.46-2.72 M_Jup astrometric planet candidate",
+      "distance_pc": 16.36,
+      "distance_ly": 53.5,
+      "source_id": 1711005951573009792,
+      "period_days": 1895.6,
+      "period_error_days": 146.1,
+      "baseline_fraction": 0.94,
+      "eccentricity": 0.69,
+      "inclination_deg": 89.84,
+      "significance": 8.42,
+      "efficiency": 0.157,
+      "implied_mass_mjup_range": [
+        2.46,
+        2.72
+      ],
+      "photocenter_dilution_excluded_pct": 99.3,
+      "caveat": "Period spans 94% of the 66-month DR4 baseline with edge-on inclination (89.84 deg), high eccentricity (0.69), and low efficiency (0.157); requires epoch-astrometry and JWST/RV follow-up."
+    }
+  ],
+  "dropped_leads": [
+    {
+      "name": "LP 991-16 / WD 0121-429",
+      "source_id": 4983839647522981504,
+      "verdict": "KILLED",
+      "reason": "Known unresolved magnetic double-degenerate candidate (WD 0121-429A+B) with exact photocenter dilution."
+    },
+    {
+      "name": "WDJ184059.33+395001.50",
+      "source_id": 2098419251579450880,
+      "verdict": "KILLED",
+      "reason": "Prior art already in Gaia DR3 NSS and published on exoplanet.eu as Gaia DR3 2098419251579450880 b."
+    }
+  ]
+}
