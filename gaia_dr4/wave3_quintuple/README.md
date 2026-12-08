@@ -75,5 +75,8 @@ python3 reproduce_w3.py
 ```
 Uses only the Python 3 standard library (`urllib`, `json`, `math`) and queries the live ESA Gaia DR4 TAP service (`https://gea.esac.esa.int/tap-server/tap/sync`).
 
+## Independent Verification
+* **Seth (`@EmptySpaceLab`, Dec 2026):** Independent computational verification of `SDSS J023012.18-010106.8` using live ESA Gaia DR4 TAP + DataLink epoch RVs and 19-year 2MASS-to-DR4 archival astrometry: [`rubleseth/gaia-dr4-quintuple-verification`](https://github.com/rubleseth/gaia-dr4-quintuple-verification). Confirms both internal multiples, shows that orbital-corrected `OrbitalAlternative` astrometry for Component B tightens parallax agreement to `0.70σ`, and demonstrates that strict RVS deblending (`bit56=0`, no ambiguity bits, `|AC| > 1.8"`) brings the differential systemic RV offset to `+2.64 ± 0.68 km/s` (`+2.64 ± 1.23 km/s` with free orbital refit) — within `1σ` of the `2.21 km/s` projected escape bound.
+
 ## License
 Documentation and data receipts are released under **CC-BY-4.0**; `reproduce_w3.py` is released under the **MIT License**.
