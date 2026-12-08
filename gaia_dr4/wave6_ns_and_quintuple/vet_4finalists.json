@@ -1,0 +1,672 @@
+{
+  "A1_triple": {
+    "source_id": "6426914196162971648",
+    "gaia": {
+      "source_id": 6426914196162971648,
+      "ra": 298.7364935855758,
+      "dec": -67.40058160744299,
+      "parallax": 16.873975703054388,
+      "parallax_error": 0.018001447,
+      "pmra": -38.952200883166924,
+      "pmra_error": 0.16360608,
+      "pmdec": 121.47758919117855,
+      "pmdec_error": 0.018818583,
+      "phot_g_mean_mag": 12.867267,
+      "phot_g_mean_flux": 126642.48180216464,
+      "phot_bp_mean_flux": 32399.880686674427,
+      "phot_rp_mean_flux": 161385.28735180994,
+      "bp_rp": 2.299983,
+      "radial_velocity": 29.96174,
+      "radial_velocity_error": 0.36394653,
+      "rvs_spec_sig_to_noise": 80.197784,
+      "ruwe": null,
+      "ipd_frac_multi_peak": 0,
+      "ipd_gof_harmonic_amplitude": null,
+      "astrometric_excess_noise": null
+    },
+    "bp_rp_excess": 1.5301750666984488,
+    "dr3_nss": [],
+    "dr4_nss2": [
+      {
+        "source_id": 6426914196162971648,
+        "solution_type": "SB1",
+        "period": 88.47385173444869,
+        "period_error": 0.112565376,
+        "eccentricity": 0.16859559428865614,
+        "eccentricity_error": 0.046533648,
+        "inclination": null,
+        "inclination_error": null,
+        "significance": 18.371332,
+        "gof": 4.0307474,
+        "tuwe": null,
+        "semi_amplitude_primary": 10.088831146298997,
+        "semi_amplitude_primary_error": 0.5491617,
+        "mass_function": [
+          0.009012509,
+          NaN
+        ],
+        "rv_n_good_obs_primary": 88,
+        "astrometric_n_good_obs_al": null,
+        "a_thiele_innes": null,
+        "b_thiele_innes": null,
+        "f_thiele_innes": null,
+        "g_thiele_innes": null,
+        "flags": 0
+      }
+    ],
+    "dr4_nssm": [
+      {
+        "source_id": 6426914196162971648,
+        "solution_type": "OrbitalAlternativeMultiple",
+        "period": 1974.0453128551121,
+        "period_error": 31.902782,
+        "period2": 88.26126941325349,
+        "period2_error": 0.055607673,
+        "eccentricity": 0.18738783354438351,
+        "eccentricity_error": 0.009770966,
+        "eccentricity2": 0.08636187393656099,
+        "eccentricity2_error": 0.031044569,
+        "inclination": 112.18618314229019,
+        "inclination_error": 0.5567423,
+        "inclination2": 115.65844775049558,
+        "inclination2_error": 1.1878765,
+        "semi_major_axis": 6.947845546149982,
+        "semi_major_axis_error": 0.23148419,
+        "semi_major_axis2": 1.0104577619527446,
+        "semi_major_axis2_error": 0.021088246,
+        "significance": 30.014341,
+        "gof": null,
+        "tuwe": null,
+        "astrometric_n_good_obs_al": 1371,
+        "flags": 0
+      }
+    ],
+    "dr4_masses": [
+      {
+        "source_id": 6426914196162971648,
+        "m1": 0.6830851,
+        "m1_lower": 0.6635943,
+        "m1_upper": 0.70300007,
+        "m2": null,
+        "m2_lower": 0.11085869,
+        "m2_upper": 0.11802399,
+        "fluxratio": null,
+        "fluxratio_lower": 0.0,
+        "fluxratio_upper": null,
+        "combination_method": "ORBITAL_M1",
+        "m1_ref": "Multiple",
+        "flag": "A"
+      },
+      {
+        "source_id": 6426914196162971648,
+        "m1": 0.5026538,
+        "m1_lower": 0.49000794,
+        "m1_upper": 0.51538277,
+        "m2": 0.1804313,
+        "m2_lower": 0.1682302,
+        "m2_upper": 0.19285317,
+        "fluxratio": 0.09838558,
+        "fluxratio_lower": 0.08097249,
+        "fluxratio_upper": 0.11658598,
+        "combination_method": "ORBITAL_SB1_M1",
+        "m1_ref": "IsocLum_A0map_MHphot",
+        "flag": "A"
+      }
+    ],
+    "simbad": "ERROR: HTTP Error 404: Not Found",
+    "vizier": {
+      "WDS": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "MSC": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "EB21": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "2MASS": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "AllWISE": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "GALEX": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "PS1": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "TIC": [
+        "ERROR: HTTP Error 404: Not Found"
+      ]
+    },
+    "gaia_neighbors_20arcsec": [
+      {
+        "source_id": 6426914196160906880,
+        "phot_g_mean_mag": 18.100567,
+        "bp_rp": 1.0036621,
+        "parallax": 0.32078757163833854,
+        "pmra": -0.4214766821874776,
+        "pmdec": -3.9794405179177805,
+        "radial_velocity": null,
+        "sep": 7.950724084157661
+      },
+      {
+        "source_id": 6426914196162971264,
+        "phot_g_mean_mag": 14.38602,
+        "bp_rp": 2.6565046,
+        "parallax": 16.86339224082084,
+        "pmra": -35.9936648058493,
+        "pmdec": 117.24354825850907,
+        "radial_velocity": 30.257406,
+        "sep": 11.861252894427375
+      }
+    ]
+  },
+  "A1_binary": {
+    "source_id": "6426914196162971264",
+    "gaia": {
+      "source_id": 6426914196162971264,
+      "ra": 298.736008482172,
+      "dec": -67.40387150619344,
+      "parallax": 16.86339224082084,
+      "parallax_error": 0.018811198,
+      "pmra": -35.9936648058493,
+      "pmra_error": 0.00748134,
+      "pmdec": 117.24354825850907,
+      "pmdec_error": 0.00843038,
+      "phot_g_mean_mag": 14.38602,
+      "phot_g_mean_flux": 31266.421080994063,
+      "phot_bp_mean_flux": 6311.619069919716,
+      "phot_rp_mean_flux": 43658.60701239518,
+      "bp_rp": 2.6565046,
+      "radial_velocity": 30.257406,
+      "radial_velocity_error": 2.8896508,
+      "rvs_spec_sig_to_noise": 26.219646,
+      "ruwe": null,
+      "ipd_frac_multi_peak": 0,
+      "ipd_gof_harmonic_amplitude": null,
+      "astrometric_excess_noise": null
+    },
+    "bp_rp_excess": 1.5982074172438727,
+    "dr3_nss": [
+      {
+        "source_id": 6426914196162971264,
+        "nss_solution_type": "Orbital",
+        "period": 68.29134465488696,
+        "eccentricity": 0.5638584633729277,
+        "significance": 28.643236
+      }
+    ],
+    "dr4_nss2": [
+      {
+        "source_id": 6426914196162971264,
+        "solution_type": "OrbitalAlternative",
+        "period": 68.32520185980742,
+        "period_error": 0.022691164,
+        "eccentricity": 0.5816266371678452,
+        "eccentricity_error": 0.030553643,
+        "inclination": 123.33986630784199,
+        "inclination_error": 1.8508124,
+        "significance": 29.737598,
+        "gof": null,
+        "tuwe": null,
+        "semi_amplitude_primary": null,
+        "semi_amplitude_primary_error": null,
+        "mass_function": null,
+        "rv_n_good_obs_primary": null,
+        "astrometric_n_good_obs_al": 1279,
+        "a_thiele_innes": -0.5110029169267867,
+        "b_thiele_innes": 0.12721215219058593,
+        "f_thiele_innes": 0.4833715236457088,
+        "g_thiele_innes": 0.5718499526714256,
+        "flags": 0
+      },
+      {
+        "source_id": 6426914196162971264,
+        "solution_type": "Orbital",
+        "period": 68.32514830584853,
+        "period_error": 0.023513854,
+        "eccentricity": 0.5817042271402209,
+        "eccentricity_error": 0.032112595,
+        "inclination": 123.33393099847693,
+        "inclination_error": 1.9431818,
+        "significance": 28.389048,
+        "gof": 7.039875,
+        "tuwe": 1.009873,
+        "semi_amplitude_primary": null,
+        "semi_amplitude_primary_error": null,
+        "mass_function": null,
+        "rv_n_good_obs_primary": null,
+        "astrometric_n_good_obs_al": 1279,
+        "a_thiele_innes": null,
+        "b_thiele_innes": null,
+        "f_thiele_innes": null,
+        "g_thiele_innes": null,
+        "flags": 54606145481867264
+      }
+    ],
+    "dr4_nssm": [],
+    "dr4_masses": [
+      {
+        "source_id": 6426914196162971264,
+        "m1": 0.29122427,
+        "m1_lower": 0.28068784,
+        "m1_upper": 0.30184367,
+        "m2": 0.14479764,
+        "m2_lower": 0.10525554,
+        "m2_upper": 0.18860386,
+        "fluxratio": 0.16408972,
+        "fluxratio_lower": 0.07160227,
+        "fluxratio_upper": 0.26664013,
+        "combination_method": "ORBITAL_LIA_M1",
+        "m1_ref": "IsocLum_A0map_MHphot",
+        "flag": "GS"
+      }
+    ],
+    "simbad": "ERROR: HTTP Error 404: Not Found",
+    "vizier": {
+      "WDS": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "MSC": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "EB21": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "2MASS": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "AllWISE": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "GALEX": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "PS1": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "TIC": [
+        "ERROR: HTTP Error 404: Not Found"
+      ]
+    },
+    "gaia_neighbors_20arcsec": [
+      {
+        "source_id": 6426914196160906880,
+        "phot_g_mean_mag": 18.100567,
+        "bp_rp": 1.0036621,
+        "parallax": 0.32078757163833854,
+        "pmra": -0.4214766821874776,
+        "pmdec": -3.9794405179177805,
+        "radial_velocity": null,
+        "sep": 11.934566255652937
+      },
+      {
+        "source_id": 6426914196162971648,
+        "phot_g_mean_mag": 12.867267,
+        "bp_rp": 2.299983,
+        "parallax": 16.873975703054388,
+        "pmra": -38.952200883166924,
+        "pmdec": 121.47758919117855,
+        "radial_velocity": 29.96174,
+        "sep": 11.86444399063937
+      },
+      {
+        "source_id": 6426913990004704128,
+        "phot_g_mean_mag": 21.575016,
+        "bp_rp": 1.6772003,
+        "parallax": 0.6262476536340871,
+        "pmra": -2.110345705936076,
+        "pmdec": 5.523534480331279,
+        "radial_velocity": null,
+        "sep": 18.3262931109078
+      }
+    ]
+  },
+  "B1_NS_77pc": {
+    "source_id": "6706374111666408960",
+    "gaia": {
+      "source_id": 6706374111666408960,
+      "ra": 272.0371351378115,
+      "dec": -48.8558395726004,
+      "parallax": 12.968844957138854,
+      "parallax_error": 0.01399863,
+      "pmra": 74.11858171368227,
+      "pmra_error": 0.10099687,
+      "pmdec": -131.2656760638146,
+      "pmdec_error": 0.24010304,
+      "phot_g_mean_mag": 9.53995,
+      "phot_g_mean_flux": 2713351.3776598824,
+      "phot_bp_mean_flux": 1573603.4798522382,
+      "phot_rp_mean_flux": 1914180.8188429296,
+      "bp_rp": 0.7694006,
+      "radial_velocity": -18.80372,
+      "radial_velocity_error": 0.19882628,
+      "rvs_spec_sig_to_noise": 209.44414,
+      "ruwe": null,
+      "ipd_frac_multi_peak": 0,
+      "ipd_gof_harmonic_amplitude": null,
+      "astrometric_excess_noise": null
+    },
+    "bp_rp_excess": 1.2854156403816712,
+    "dr3_nss": [
+      {
+        "source_id": 6706374111666408960,
+        "nss_solution_type": "AstroSpectroSB1",
+        "period": 3382.3223379609894,
+        "eccentricity": 0.5109326020180323,
+        "significance": 14.403239
+      }
+    ],
+    "dr4_nss2": [
+      {
+        "source_id": 6706374111666408960,
+        "solution_type": "AstroSpectroSB1",
+        "period": 3658.2264221617975,
+        "period_error": 76.22721,
+        "eccentricity": 0.5249058982334974,
+        "eccentricity_error": 0.0042081424,
+        "inclination": 122.83037935027778,
+        "inclination_error": 0.23701338,
+        "significance": 60.058434,
+        "gof": -1.1735877,
+        "tuwe": null,
+        "semi_amplitude_primary": 11.092467734842934,
+        "semi_amplitude_primary_error": 0.35427898,
+        "mass_function": null,
+        "rv_n_good_obs_primary": 31,
+        "astrometric_n_good_obs_al": 588,
+        "a_thiele_innes": null,
+        "b_thiele_innes": null,
+        "f_thiele_innes": null,
+        "g_thiele_innes": null,
+        "flags": 72057594037927936
+      }
+    ],
+    "dr4_nssm": [],
+    "dr4_masses": [
+      {
+        "source_id": 6706374111666408960,
+        "m1": 0.84774965,
+        "m1_lower": 0.81538063,
+        "m1_upper": 0.8801264,
+        "m2": 1.3920096,
+        "m2_lower": 1.303966,
+        "m2_upper": 1.4885839,
+        "fluxratio": -0.0018655916,
+        "fluxratio_lower": -0.022692323,
+        "fluxratio_upper": 0.020805521,
+        "combination_method": "ASTROSPECTROSB1_M1",
+        "m1_ref": "IsocLum_A0map",
+        "flag": null
+      }
+    ],
+    "simbad": "ERROR: HTTP Error 404: Not Found",
+    "vizier": {
+      "WDS": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "MSC": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "EB21": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "2MASS": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "AllWISE": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "GALEX": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "PS1": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "TIC": [
+        "ERROR: HTTP Error 404: Not Found"
+      ]
+    },
+    "gaia_neighbors_20arcsec": [
+      {
+        "source_id": 6706374317815044736,
+        "phot_g_mean_mag": 20.061626,
+        "bp_rp": 2.4629574,
+        "parallax": 0.6423723777844714,
+        "pmra": 1.6376994721527551,
+        "pmdec": -2.9470402550021246,
+        "radial_velocity": null,
+        "sep": 17.190548146206822
+      },
+      {
+        "source_id": 6706374111662565760,
+        "phot_g_mean_mag": 20.767035,
+        "bp_rp": 1.0562305,
+        "parallax": -0.2320649519778992,
+        "pmra": -1.4830996281665694,
+        "pmdec": -5.192394645979363,
+        "radial_velocity": null,
+        "sep": 14.932538718411394
+      },
+      {
+        "source_id": 6706379987170772992,
+        "phot_g_mean_mag": 18.611353,
+        "bp_rp": 0.9070473,
+        "parallax": 0.1534535076130855,
+        "pmra": -1.6941421472144338,
+        "pmdec": -9.676966193390724,
+        "radial_velocity": null,
+        "sep": 17.45782271890961
+      },
+      {
+        "source_id": 6706374111660077824,
+        "phot_g_mean_mag": 19.521145,
+        "bp_rp": 0.9722996,
+        "parallax": 0.057981040235181525,
+        "pmra": -5.171769953225331,
+        "pmdec": -14.161298804459113,
+        "radial_velocity": null,
+        "sep": 13.865565618517854
+      },
+      {
+        "source_id": 6706374107359719168,
+        "phot_g_mean_mag": 18.375755,
+        "bp_rp": 1.0583038,
+        "parallax": 0.3892871517750306,
+        "pmra": 5.048002640489289,
+        "pmdec": -13.445703283333543,
+        "radial_velocity": null,
+        "sep": 13.956397139285162
+      },
+      {
+        "source_id": 6706374111662566912,
+        "phot_g_mean_mag": 20.946281,
+        "bp_rp": 1.6328545,
+        "parallax": null,
+        "pmra": null,
+        "pmdec": null,
+        "radial_velocity": null,
+        "sep": 8.57910560091283
+      },
+      {
+        "source_id": 6706374111660088448,
+        "phot_g_mean_mag": 19.245234,
+        "bp_rp": 0.95018196,
+        "parallax": 1.1069609319043492,
+        "pmra": -1.549489239235584,
+        "pmdec": -2.028613033583628,
+        "radial_velocity": null,
+        "sep": 6.713395159466307
+      },
+      {
+        "source_id": 6706374111656611072,
+        "phot_g_mean_mag": 20.227829,
+        "bp_rp": 1.3698692,
+        "parallax": 0.9929824076978024,
+        "pmra": -0.15763243968719037,
+        "pmdec": -4.559457903240351,
+        "radial_velocity": null,
+        "sep": 11.27454425702894
+      },
+      {
+        "source_id": 6706374111660079488,
+        "phot_g_mean_mag": 20.104717,
+        "bp_rp": 1.0177612,
+        "parallax": -0.30101952277329297,
+        "pmra": -2.6471290681809334,
+        "pmdec": -5.378715496202646,
+        "radial_velocity": null,
+        "sep": 8.131755375155226
+      },
+      {
+        "source_id": 6706374107359628416,
+        "phot_g_mean_mag": 17.462948,
+        "bp_rp": 0.8876991,
+        "parallax": 0.3045638808342112,
+        "pmra": -1.083105197024052,
+        "pmdec": -2.2805518376294724,
+        "radial_velocity": null,
+        "sep": 18.36975421221016
+      },
+      {
+        "source_id": 6706374111670842368,
+        "phot_g_mean_mag": 20.29356,
+        "bp_rp": null,
+        "parallax": null,
+        "pmra": null,
+        "pmdec": null,
+        "radial_velocity": null,
+        "sep": 2.468357855085321
+      },
+      {
+        "source_id": 6706379987178526848,
+        "phot_g_mean_mag": 20.96871,
+        "bp_rp": 0.73139,
+        "parallax": 1.1486820886176874,
+        "pmra": -2.8711098547486715,
+        "pmdec": -8.680354518859907,
+        "radial_velocity": null,
+        "sep": 14.483538597518642
+      },
+      {
+        "source_id": 6706374111660088320,
+        "phot_g_mean_mag": 19.68296,
+        "bp_rp": null,
+        "parallax": 0.44883597268934616,
+        "pmra": 5.483460424994248,
+        "pmdec": -6.087161690203933,
+        "radial_velocity": null,
+        "sep": 7.691967391358272
+      }
+    ]
+  },
+  "B4_NS_275pc": {
+    "source_id": "7785921009746688",
+    "gaia": {
+      "source_id": 7785921009746688,
+      "ra": 46.86639925395488,
+      "dec": 7.6906584177588115,
+      "parallax": 3.638129072286545,
+      "parallax_error": 0.010447883,
+      "pmra": 6.271228307773769,
+      "pmra_error": 0.017168846,
+      "pmdec": -6.5751460247699764,
+      "pmdec_error": 0.008235377,
+      "phot_g_mean_mag": 11.82089,
+      "phot_g_mean_flux": 331993.7484039208,
+      "phot_bp_mean_flux": 171019.7114411722,
+      "phot_rp_mean_flux": 265401.39750209596,
+      "bp_rp": 1.033824,
+      "radial_velocity": 65.57366,
+      "radial_velocity_error": 0.22163004,
+      "rvs_spec_sig_to_noise": 68.06283,
+      "ruwe": null,
+      "ipd_frac_multi_peak": 0,
+      "ipd_gof_harmonic_amplitude": null,
+      "astrometric_excess_noise": null
+    },
+    "bp_rp_excess": 1.314546165526875,
+    "dr3_nss": [
+      {
+        "source_id": 7785921009746688,
+        "nss_solution_type": "SB1",
+        "period": 1.7651932535917343,
+        "eccentricity": 0.24034937144310328,
+        "significance": 10.106012
+      }
+    ],
+    "dr4_nss2": [
+      {
+        "source_id": 7785921009746688,
+        "solution_type": "AstroSpectroSB1",
+        "period": 1761.2251150135573,
+        "period_error": 1.9894973,
+        "eccentricity": 0.7287872990113567,
+        "eccentricity_error": 0.00283265,
+        "inclination": 116.21685529362878,
+        "inclination_error": 0.15460548,
+        "significance": 259.0301,
+        "gof": -0.2653475,
+        "tuwe": null,
+        "semi_amplitude_primary": 17.415579128819296,
+        "semi_amplitude_primary_error": 0.3802181,
+        "mass_function": null,
+        "rv_n_good_obs_primary": 45,
+        "astrometric_n_good_obs_al": 604,
+        "a_thiele_innes": null,
+        "b_thiele_innes": null,
+        "f_thiele_innes": null,
+        "g_thiele_innes": null,
+        "flags": 0
+      }
+    ],
+    "dr4_nssm": [],
+    "dr4_masses": [
+      {
+        "source_id": 7785921009746688,
+        "m1": 1.1211568,
+        "m1_lower": 1.0679418,
+        "m1_upper": 1.173346,
+        "m2": 1.3946617,
+        "m2_lower": 1.3360459,
+        "m2_upper": 1.4519818,
+        "fluxratio": 0.020234255,
+        "fluxratio_lower": 0.007102335,
+        "fluxratio_upper": 0.033579104,
+        "combination_method": "ASTROSPECTROSB1_M1",
+        "m1_ref": "IsocLum_A0map_MHspec",
+        "flag": null
+      }
+    ],
+    "simbad": "ERROR: HTTP Error 404: Not Found",
+    "vizier": {
+      "WDS": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "MSC": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "EB21": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "2MASS": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "AllWISE": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "GALEX": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "PS1": [
+        "ERROR: HTTP Error 404: Not Found"
+      ],
+      "TIC": [
+        "ERROR: HTTP Error 404: Not Found"
+      ]
+    },
+    "gaia_neighbors_20arcsec": []
+  }
+}

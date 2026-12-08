@@ -1,0 +1,1090 @@
+{
+  "stats": {
+    "records": 213,
+    "attachments_scanned": 1553,
+    "archive_members_scanned": 6666,
+    "skipped_large": 96
+  },
+  "hit_targets": [],
+  "clean_targets": [
+    "UCAC4 489-004327",
+    "TIC 365337870",
+    "365337870",
+    "03072792+0741266",
+    "LDS 690",
+    "19549-6726",
+    "UCAC4 113-130580",
+    "TIC 396167203",
+    "396167203",
+    "TIC 396167205",
+    "396167205"
+  ],
+  "hits": [],
+  "records_scanned": [
+    {
+      "id": 24958389,
+      "date": "2026-12-08",
+      "title": "TIC 65344135.01: a 36.88-day transiting sub-Saturn candidate in public TESS data (analysis, ephemeris and follow-up package)"
+    },
+    {
+      "id": 24910089,
+      "date": "2026-12-07",
+      "title": "Siril Astrometry Catalogue extracted from Gaia DR4"
+    },
+    {
+      "id": 24925294,
+      "date": "2026-12-07",
+      "title": "Siril Spectrophotometric Catalog extracted from Gaia DR4 (uncompressed for random access)"
+    },
+    {
+      "id": 24822471,
+      "date": "2026-12-04",
+      "title": "Gaia DR4 catalogue, cell measurements, N-body mock tables and code for vertical breathing in the Milky Way bar region"
+    },
+    {
+      "id": 24897893,
+      "date": "2026-12-06",
+      "title": "PHANTOM Candidate EPIC 247458708 (TIC 68573783): An 11.662-Day, 1.3-Earth-Radius Transit Candidate Around a Nearby M5 Dwarf in K2 Photometry"
+    },
+    {
+      "id": 24892993,
+      "date": "2026-12-06",
+      "title": "Gaia DR4 3723361785181985280: A 647.7-Day Binary Hosting a 1.68 Solar-Mass Dark Companion Candidate"
+    },
+    {
+      "id": 24881307,
+      "date": "2026-12-06",
+      "title": "Replication Data and Code for: Astrometric-Spectroscopic Audits of Gaia DR4 Black Hole Candidates, an Archive Classification Discrepancy, and an Inclination-Controlled TESS Census of Low-Flux-Ratio Eclipsing Binaries"
+    },
+    {
+      "id": 24881271,
+      "date": "2026-12-06",
+      "title": "Replication Data and Code for: Localizing Blazar Optical Cores Relative to VLBI with Exact 1/F Gaia DR4 Epoch Varstrometry"
+    },
+    {
+      "id": 24881199,
+      "date": "2026-12-06",
+      "title": "Replication Data and Code for: Orbital Pulsation-Modulated Variability-Induced Motion in Gaia DR4 and a Geometric Orbital-Cepheid Cross-Check of the Bright-Star Parallax Bias"
+    },
+    {
+      "id": 24881117,
+      "date": "2026-12-06",
+      "title": "Replication Data and Code for: CD-56 1162 (TIC 382044802): The Brightest Repeating Self-Lensing and Doppler-Beaming Massive White Dwarf Binary"
+    },
+    {
+      "id": 24881625,
+      "date": "2026-12-06",
+      "title": "shikharsehgal1/tess-gaia-dr4-candidates: v1.2: corrected depths/radii, rerun checks, revised paper"
+    },
+    {
+      "id": 24867256,
+      "date": "2026-12-05",
+      "title": "SearchChev catalogue, version 2: periodic variables among Gaia DR3 stars without a variability result (6,843 stars, 38 new)"
+    },
+    {
+      "id": 24860653,
+      "date": "2026-12-05",
+      "title": "gaia-dr4-nss-tools: CDN77 Parquet OffsetIndex Reader and Gaia DR4 NSS Verification Tools"
+    },
+    {
+      "id": 24851461,
+      "date": "2026-12-05",
+      "title": "V0349 Cas (Gaia DR4 2008809775475447808): Offline-Reproducible Data, Verification Code, and Preprint"
+    },
+    {
+      "id": 24851371,
+      "date": "2026-12-05",
+      "title": "Data and code for \"CNS5 #181 (WT 1109): A 24.7 pc, 28.2 hr M-Dwarf--White Dwarf Binary in Gaia DR4\""
+    },
+    {
+      "id": 24851369,
+      "date": "2026-12-05",
+      "title": "Data and code for \"Gaia DR4 1361792640455796096: A 34.7 pc Post-Common-Envelope M4V--Cool White Dwarf Binary Candidate\""
+    },
+    {
+      "id": 24843960,
+      "date": "2026-12-05",
+      "title": "Data and code for \"Gaia DR4 1416559074116556032: A 194 pc M-Dwarf\u2013Dark Compact Companion Binary Candidate\""
+    },
+    {
+      "id": 24843958,
+      "date": "2026-12-05",
+      "title": "Data and code for \"PHL 1040 (HE 0131+0149): A 45.5-Day Double White Dwarf Solved by Gaia DR4, UVES, and Composite SED\""
+    },
+    {
+      "id": 24843956,
+      "date": "2026-12-05",
+      "title": "Data and code for \"Gaia DR4 230386551181246208 + 230386546885708544: A 121 pc Hierarchical Triple White Dwarf Candidate\""
+    },
+    {
+      "id": 24842222,
+      "date": "2026-12-05",
+      "title": "Data, Code, and Preprint for: Five Prioritized Transiting Giant Exoplanet Candidates from Joint Gaia DR4 and Multi-Sector TESS Photometric Vetting"
+    },
+    {
+      "id": 24839925,
+      "date": "2026-12-05",
+      "title": "Data and code for \"Gaia DR4 5958944416543307648: An Unmodeled 2014 Multi-Band Parallax Microlensing Event with a Tentative Dark-Remnant Astrometric Signal\""
+    },
+    {
+      "id": 24839892,
+      "date": "2026-12-05",
+      "title": "Data and code for \"WD 0252-350: A Gaia DR4 79-Day Halo He+CO Double White Dwarf Candidate\""
+    },
+    {
+      "id": 24839818,
+      "date": "2026-12-05",
+      "title": "Data and code for \"Gaia DR4 3431656505612377856: A 97 pc Cool White Dwarf--Massive Dark Companion Binary Candidate\""
+    },
+    {
+      "id": 24829397,
+      "date": "2026-12-04",
+      "title": "[? (?\u2192|\u21c4?) \u21c4] \u0394C! \u21c4 \u0394M \u21c4 \u0394L \u2014 Vortex-Driven Emergence from a Super-Infinite Chaos Substrate at a G\u00f6delian Boundary, through Matryoshka Filtering, de Moivre Snap-Ins, and Kakeya-Inspired Geometric Constraints"
+    },
+    {
+      "id": 24815787,
+      "date": "2026-12-04",
+      "title": "Data for \"WDJ083231.55-040806.97: A 7.20 hr Rotating Cool DQ White Dwarf with Phase-Modulated C2 Swan Absorption\""
+    },
+    {
+      "id": 24754070,
+      "date": "2026-12-04",
+      "title": "Data and code for \"Multi-Archive Re-Evaluation of the 0.974\u2033 (8.12 kpc) z=1.25 Dual-Quasar Candidate J0900-0227 with Gaia DR4, HSC DR3, and DESI DR1\""
+    },
+    {
+      "id": 24805011,
+      "date": "2026-12-04",
+      "title": "Gaia DR4 Candidate Dark-Companion Binaries Around Main-Sequence Stars (RNAAS Preprints and Offline Reproducibility Package)"
+    },
+    {
+      "id": 24807017,
+      "date": "2026-12-04",
+      "title": "Data and code for \"SDSS J103912.92+173913.4: A Gaia DR4 Edge-On 719 Day White Dwarf-Dark Remnant Binary Candidate\""
+    },
+    {
+      "id": 24801732,
+      "date": "2026-12-03",
+      "title": "NESS distances: Gaia DR4 neighbour fields for the NESS association step (catalogue v2)"
+    },
+    {
+      "id": 24803018,
+      "date": "2026-12-03",
+      "title": "Gaia DR4 Publication Suite (December 2026): Six Peer-Audited Manuscripts, Rebuilt Vector Figures, Electronic Catalogs, and Triple-AI Verification Audit Trail"
+    },
+    {
+      "id": 24785400,
+      "date": "2026-12-03",
+      "title": "esa/gaia-supdate: Gaia DR4 version"
+    },
+    {
+      "id": 24783628,
+      "date": "2026-12-03",
+      "title": "Gaia DR4 Montr\u00e9al hackday data: nearby-star samples, white dwarfs, ultracool dwarfs, and photometric sequences"
+    },
+    {
+      "id": 24768686,
+      "date": "2026-12-03",
+      "title": "Gaia DR4 Orbital and Mass Constraints on 14 Binaries Proposed to Host Black Holes"
+    },
+    {
+      "id": 24768327,
+      "date": "2026-12-03",
+      "title": "Revisiting the Orbit and Companion Mass of LB-1 with Gaia DR4 Epoch Astrometry"
+    },
+    {
+      "id": 24765677,
+      "date": "2026-12-03",
+      "title": "Simultaneous Joint Astrometric and Radial-Velocity 3D Orbits for 15 Uncataloged Binaries, Brown Dwarfs, and Dark Compact Candidates in ESA Gaia DR4"
+    },
+    {
+      "id": 24764738,
+      "date": "2026-12-03",
+      "title": "An Independent Test of the Gaia DR4 Parallax Bias at Bright Magnitudes"
+    },
+    {
+      "id": 24764616,
+      "date": "2026-12-03",
+      "title": "A Multi-benchmark Validation of the Gaia DR4 astrometric systematics"
+    },
+    {
+      "id": 23489011,
+      "date": "2026-12-02",
+      "title": "Figures and tables related to the Gaia DR4 Nearest Stars Dynamics catalogue"
+    },
+    {
+      "id": 24718433,
+      "date": "2026-12-01",
+      "title": "Preregistration: wide binaries in Gaia DR4 as a test of the 4D-fall model r7f (frozen r17)"
+    },
+    {
+      "id": 24712608,
+      "date": "2026-12-01",
+      "title": "The Spanish REG - Coordination for DR4"
+    },
+    {
+      "id": 24547891,
+      "date": "2026-11-26",
+      "title": "Gaia DR3 orbital predictions and TESS eclipse detections for long-period companions (deposited before Gaia DR4)"
+    },
+    {
+      "id": 24510770,
+      "date": "2026-11-24",
+      "title": "Preparing for Mira spectra in Gaia DR4: Improving the GSP-Spec pipeline in the cold giants domain"
+    },
+    {
+      "id": 24512403,
+      "date": "2026-11-24",
+      "title": "Chemical decoding the Galactic halo with large-scale surveys"
+    },
+    {
+      "id": 24466134,
+      "date": "2026-11-23",
+      "title": "Emergent-scalar-field gravity as a radial acceleration relation: tests from the Solar System to Gaia DR4"
+    },
+    {
+      "id": 24387401,
+      "date": "2026-11-20",
+      "title": "SEAL_gaia: A pre-registered test of whether Gaia DR4 narrows the reading-dependence of wide-binary gravity inferences"
+    },
+    {
+      "id": 24387977,
+      "date": "2026-11-20",
+      "title": "sblunt/orbitize: 4.0.0!"
+    },
+    {
+      "id": 24354087,
+      "date": "2026-11-18",
+      "title": "SDP UC-06: preregistration of a Gaia DR4 test for dark companions of star-cluster members"
+    },
+    {
+      "id": 23875628,
+      "date": "2026-12-08",
+      "title": "The Sydney Radio Star Catalogue version 2.0"
+    },
+    {
+      "id": 24948677,
+      "date": "2026-12-07",
+      "title": "StarGateVR Immersive Virtual Reality Exploration of Astronomical Datasets: A Case Study Hyades Gate Datasets"
+    },
+    {
+      "id": 24924563,
+      "date": "2026-12-21",
+      "title": "266. Reflections on the release of DR4"
+    },
+    {
+      "id": 24924199,
+      "date": "2026-12-07",
+      "title": "265. Gaia Data Release 4"
+    },
+    {
+      "id": 24924061,
+      "date": "2026-11-23",
+      "title": "264. Blue stragglers"
+    },
+    {
+      "id": 24923729,
+      "date": "2026-11-09",
+      "title": "263. The progenitors of supernovae SN Ia"
+    },
+    {
+      "id": 24923528,
+      "date": "2026-10-19",
+      "title": "262. Main sequence splits in clusters"
+    },
+    {
+      "id": 24923472,
+      "date": "2026-10-05",
+      "title": "261.\tHypervelocity white dwarfs"
+    },
+    {
+      "id": 24923417,
+      "date": "2026-09-21",
+      "title": "260. Sub-halos and the Milky Way disk"
+    },
+    {
+      "id": 24923359,
+      "date": "2026-09-07",
+      "title": "259. More on streams and sub-halos"
+    },
+    {
+      "id": 24923316,
+      "date": "2026-08-24",
+      "title": "258. The Raritan and Passaic streams"
+    },
+    {
+      "id": 24923257,
+      "date": "2026-08-10",
+      "title": "257. More globular cluster stellar streams"
+    },
+    {
+      "id": 24923172,
+      "date": "2026-07-27",
+      "title": "256. The edge of our star-forming disk"
+    },
+    {
+      "id": 24922985,
+      "date": "2026-07-13",
+      "title": "255. The tidal tails of open clusters"
+    },
+    {
+      "id": 24881251,
+      "date": "2026-12-06",
+      "title": "Replication Data and Code for: Paired Gaia DR3-to-DR4 Audit of the Wide-Binary Velocity Tail: Astrometric Baseline Averaging, Inner-Companion Purging, Held-Out Reanalysis, and Effective-One-Body QUMOND Bounds"
+    },
+    {
+      "id": 24853181,
+      "date": "2026-12-05",
+      "title": "PROJECT SOVEREIGN GENESIS: A GAIA INITIATIVE MANIFESTO GEN-HEX BIO-SOLAR-MECHATRONICS: RELOCATABLE AIRPORT SAF & VTOL INFRASTRUCTURE"
+    },
+    {
+      "id": 24851098,
+      "date": "2026-12-05",
+      "title": "GAIA"
+    },
+    {
+      "id": 24769047,
+      "date": "2026-12-03",
+      "title": "Project Genesis: Gaia Initiative Gen-Hex Advanced Bio-Dental Care HEXTEK Conceptual Design Manifesto"
+    },
+    {
+      "id": 24746797,
+      "date": "2026-12-02",
+      "title": "AstroLink Gaia DR3 Star Cluster Catalogue"
+    },
+    {
+      "id": 24845398,
+      "date": "2026-12-04",
+      "title": "Code and aggregated data for: Prescriber profession and dispensing of opioids, benzodiazepines, and Z-drugs in Brazil, 2014 to 2021"
+    },
+    {
+      "id": 24839286,
+      "date": "2026-12-04",
+      "title": "CLIMAAX region deliverables: CLIMArcheX (Marche Region)"
+    },
+    {
+      "id": 24837003,
+      "date": "2026-12-04",
+      "title": "Contribution to the European Commission Consultation on Revision of the In-Vitro Medical Device Regulation |  Towards a Sustainable Regulatory Framework for In-house Omics Diagnostics under Article 5(5)"
+    },
+    {
+      "id": 24833481,
+      "date": "2026-12-04",
+      "title": "ExoPlanetLab: Bayesian orbit fitting of Gaia epoch astrometry and radial velocities"
+    },
+    {
+      "id": 24757378,
+      "date": "2026-12-02",
+      "title": "MADYS: the Manifold Age Determination for Young Stars | Full model database"
+    },
+    {
+      "id": 24811850,
+      "date": "2026-12-04",
+      "title": "PHANTOM Candidate TIC 267810977: A 1.72039-Day Transiting Small-Planet Candidate Around a K Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24810097,
+      "date": "2026-12-04",
+      "title": "PySyzygos: predicting stellar occultations by asteroids, planets and moons for observer sites"
+    },
+    {
+      "id": 24801548,
+      "date": "2026-12-03",
+      "title": "NESS distances: Gaia DR3 neighbour fields for the NESS association step (catalogue v1)"
+    },
+    {
+      "id": 24801487,
+      "date": "2026-12-03",
+      "title": "NESS distances: Gaia DR3 neighbour fields for the VLBI phase-space test"
+    },
+    {
+      "id": 24796962,
+      "date": "2026-12-03",
+      "title": "The sharp projective-degree bound for reduced simplex models"
+    },
+    {
+      "id": 24792594,
+      "date": "2026-12-03",
+      "title": "Opioids, benzodiazepines, and Z-drugs prescribed by dentists in Brazil, 2014 to 2021: code and aggregated data"
+    },
+    {
+      "id": 23599721,
+      "date": "2026-12-03",
+      "title": "A Hot Neptune Candidate on a 3.15-Day Orbit Interior to the Giant-Planet Candidate TOI-7387.01"
+    },
+    {
+      "id": 24786789,
+      "date": "2026-12-03",
+      "title": "From Stellar Chemistry to the Cosmic Distance Scale with Galactic Type II Cepheids"
+    },
+    {
+      "id": 24786631,
+      "date": "2026-12-03",
+      "title": "adrn/pyia: v2.0.0"
+    },
+    {
+      "id": 24766809,
+      "date": "2026-12-02",
+      "title": "Research Materials for A Candidate 19.36-day Eclipse Recurrence in TIC 79908874"
+    },
+    {
+      "id": 24759222,
+      "date": "2026-12-02",
+      "title": "Machine-learning classification of Gaia eclipsing binaries: from synthetic models to stellar populations"
+    },
+    {
+      "id": 24759153,
+      "date": "2026-12-02",
+      "title": "Revisiting the age and metallicity of open clusters Berkley 6 and S1"
+    },
+    {
+      "id": 24759126,
+      "date": "2026-12-02",
+      "title": "Rotation of open clusters and stellar associations"
+    },
+    {
+      "id": 24759094,
+      "date": "2026-12-02",
+      "title": "The solar Galactocentric distance and local kinematic parameters from Gaia DR3 using Bottlinger's equations"
+    },
+    {
+      "id": 24759091,
+      "date": "2026-12-02",
+      "title": "How Giant Planet Formation Sculpts Disc Composition and Shapes Subsequent Planet Formation"
+    },
+    {
+      "id": 24759063,
+      "date": "2026-12-02",
+      "title": "Probing Interstellar Comet Production via Exoplanet Flybys of the ONC"
+    },
+    {
+      "id": 24759061,
+      "date": "2026-12-02",
+      "title": "Data-driven Light-Curve Analysis of RR Lyrae Stars from Javalambre and Gaia: Preparing for the Rubin Era"
+    },
+    {
+      "id": 24751838,
+      "date": "2026-12-02",
+      "title": "The Millennium Prize Problems: Definitive Solutions Using the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements. (16)."
+    },
+    {
+      "id": 24749625,
+      "date": "2026-12-02",
+      "title": "gaia-dpci/GaiaXPy: GaiaXPy v3.0.0"
+    },
+    {
+      "id": 24738247,
+      "date": "2026-12-02",
+      "title": "PROJECT SOVEREIGN GENESIS: GAIA INITIATIVE GEN-HEX CARDIAC REGENERATIVE ARCHITECTURE Document Classification: Open-Source Biomimetic & Regenerative Medical Metamaterial Architecture"
+    },
+    {
+      "id": 24745980,
+      "date": "2026-12-02",
+      "title": "OGLE-IV cross-match with Gaia, TESS, ZTF, ASAS-SN and other surveys"
+    },
+    {
+      "id": 24739838,
+      "date": "2026-12-02",
+      "title": "ForestGuard AI: A Dual-Model Wildfire and Smoke Detection System  Using MobileNetV2 and YOLO11n"
+    },
+    {
+      "id": 24731128,
+      "date": "2026-11-30",
+      "title": "Spectroscopic and kinematic characterization of late-type stars (F, G, K, M)  using HERMES high-resolution echelle spectrograph and Gaia astrometric information"
+    },
+    {
+      "id": 24736166,
+      "date": "2026-12-02",
+      "title": "AN EXPLAINABLE HYBRID AI AND LARGE LANGUAGE MODEL FRAMEWORK FOR ROOT CAUSE IDENTIFICATION AND INTELLIGENT RECOVERY RECOMMENDATION IN ENTERPRISE DATA PIPELINES"
+    },
+    {
+      "id": 24733373,
+      "date": "2026-12-01",
+      "title": "PHANTOM Candidate TIC 1402031: A 3.83251-Day Transiting Sub-Neptune Candidate Around a G Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24733241,
+      "date": "2026-12-01",
+      "title": "PHANTOM Candidate TIC 455032299: A 2.50453-Day Transiting Neptune-Size Candidate Around a K Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24732175,
+      "date": "2026-12-01",
+      "title": "Random Geometric Graph Diagnostics of Inner-Galaxy Open Clusters with Gaia DR3:"
+    },
+    {
+      "id": 24729835,
+      "date": "2026-12-01",
+      "title": "PHANTOM Candidate System TIC 468373209: Two Transit Signals, at 2.0954 and 4.0878 Days, in TESS Photometry"
+    },
+    {
+      "id": 24720702,
+      "date": "2026-12-02",
+      "title": "Data and code for \"A 2.06 hr Irradiated Companion Candidate near the Hydrogen-Burning Limit Orbiting the White Dwarf WDJ161117.53+401703.17\""
+    },
+    {
+      "id": 24721600,
+      "date": "2026-12-01",
+      "title": "craws/OpenAtlas: 9.6.0"
+    },
+    {
+      "id": 24719861,
+      "date": "2026-12-01",
+      "title": "PHANTOM Candidate TIC 335927471: An 8.95046-Day Transiting Sub-Neptune Candidate Around a G Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24714099,
+      "date": "2026-07-15",
+      "title": "CeVeSo-GC: A VVVX+Gaia census of M and ultracool dwarfs toward the Galactic Centre"
+    },
+    {
+      "id": 24707294,
+      "date": "2026-12-01",
+      "title": "PHANTOM Candidate TIC 235682949: A 4.62639-Day Transiting Neptune-Size Candidate Around a K Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24703920,
+      "date": "2026-12-01",
+      "title": "PROJECT SOVEREIGN GENESIS: GAIA INITIATIVE GEN-HEX CONTRACEPTION AND BESPOKE PHARMACY CARE AND ACTIVE UNDER-GARMENT BIO-WEAR Document Classification: Open-Source Biomimetic & Medical Metamaterial Architecture"
+    },
+    {
+      "id": 24704995,
+      "date": "2026-12-01",
+      "title": "PHANTOM Candidate TIC 12631414: A 5.43716-Day Transiting Sub-Neptune Candidate Around a Young K Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24699518,
+      "date": "2026-12-01",
+      "title": "Bounded entropy change does not imply low-rank entropy approximation"
+    },
+    {
+      "id": 24698348,
+      "date": "2026-11-30",
+      "title": "Negative Results, Vetted Exclusions, and Two-Sector TESS Heartbeat Benchmark (HB32 / 429)"
+    },
+    {
+      "id": 24697130,
+      "date": "2026-11-24",
+      "title": "MESA: Mars Elevation from Shading and Altimetry (source code and trained model weights)"
+    },
+    {
+      "id": 24696497,
+      "date": "2026-11-30",
+      "title": "PHANTOM Candidate TIC 423928084: A 3.70203-Day Transiting Sub-Neptune Candidate Around a G Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24695082,
+      "date": "2026-11-30",
+      "title": "PHANTOM Candidate TIC 355585494: A 0.94408-Day Ultra-Short-Period Super-Earth Candidate Around a K Dwarf With a Bound Companion in TESS Photometry"
+    },
+    {
+      "id": 24693993,
+      "date": "2026-11-30",
+      "title": "PHANTOM Candidate TIC 311000192: A 9.57879-Day Transiting Sub-Neptune Candidate Around a Bright G Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24693464,
+      "date": "2026-11-30",
+      "title": "astropy/astroquery: v0.4.12"
+    },
+    {
+      "id": 24693005,
+      "date": "2026-11-30",
+      "title": "PHANTOM Candidate TIC 364962111: A 0.66177-Day Ultra-Short-Period Super-Earth Candidate Around a Bright G Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24590327,
+      "date": "2026-11-30",
+      "title": "LESIE-GAIA Project: Connecting Engineering Courses Through Contextualized Case Studies With a Social Purpose"
+    },
+    {
+      "id": 24691685,
+      "date": "2026-11-30",
+      "title": "PHANTOM Candidate System TIC 333661705: Two Transit Signals, at 1.3832 and 10.662 Days, Around a K Dwarf in TESS Photometry"
+    },
+    {
+      "id": 23363318,
+      "date": "2026",
+      "title": "Plastid ribosomal protein sequence alignments across diverse lineages"
+    },
+    {
+      "id": 24687478,
+      "date": "2026-11-30",
+      "title": "A new method to cleanly separate hot and cool populations using just Gaia and 2MASS photometry"
+    },
+    {
+      "id": 24653839,
+      "date": "2026-07-13",
+      "title": "Hot subdwarf binary detection via Machine Learning on a large Gaia XP spectra sample: high-resolution VUES follow-up benchmarking Gaia XP and LAMOST classifications"
+    },
+    {
+      "id": 24682664,
+      "date": "2026-07-15",
+      "title": "CeVeSo-GC: A VVVX+Gaia census of M and ultracool dwarfs toward the Galactic Centre"
+    },
+    {
+      "id": 22642554,
+      "date": "2026-09-07",
+      "title": "Flare parameters for \"Flare cascades: a statistical overview from TESS 20-s data\" (Bruno et al. 2026)"
+    },
+    {
+      "id": 24674639,
+      "date": "2026-11-30",
+      "title": "Circularity indicators for remediation activities: assessing circularity at the ex-ante and ex-post phases in compliance with the latest standards"
+    },
+    {
+      "id": 24665038,
+      "date": "2026-11-29",
+      "title": "PHANTOM Candidate TIC 337183212: A 4.17135-Day Transiting Sub-Neptune-Size Candidate Around a G Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24664671,
+      "date": "2026-11-29",
+      "title": "PHANTOM Candidate TIC 115348968: A 3.27772-Day Transiting Sub-Neptune-Size Candidate Around a K Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24652783,
+      "date": "2026-11-29",
+      "title": "The Cradle of Giants: unveiling the youngest massive stellar population in the Milky Way"
+    },
+    {
+      "id": 24658385,
+      "date": "2026-11-29",
+      "title": "PHANTOM Candidate TIC 86282795: An 8.07704-Day Transiting Sub-Neptune Candidate Around a Nearby Active K Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24646461,
+      "date": "2026-11-29",
+      "title": "PROJECT SOVEREIGN GENESIS: A GAIA INITIATIVE MANIFESTO GEN-HEX BIO-SOLAR-MECHATRONICS: THE DYNAMIC HORTICULTURAL SPHERE"
+    },
+    {
+      "id": 24632952,
+      "date": "2026-11-28",
+      "title": "Introducing MEGA, the micro-Encyclopaedia Galactica"
+    },
+    {
+      "id": 24629604,
+      "date": "2026-11-28",
+      "title": "MuRAT4: A MATLAB Framework for Multi-Resolution Seismic Attenuation Tomography"
+    },
+    {
+      "id": 24562169,
+      "date": "2026-11-26",
+      "title": "PIGS photometry DR1"
+    },
+    {
+      "id": 24621491,
+      "date": "2026-11-28",
+      "title": "Project Sovereign Genesis: Ecological & Veterinary Restoration Standard A Modular Open-Hardware Blueprint in Participatory Bio-Solar-Mechatronics"
+    },
+    {
+      "id": 24620999,
+      "date": "2026-11-28",
+      "title": "PHANTOM Candidate TIC 21015230: A 4.47786-Day Transiting Giant-Planet Candidate Around a K Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24620390,
+      "date": "2026-11-28",
+      "title": "PHANTOM Candidate TIC 234503525: A 3.09214-Day Transiting Giant-Planet Candidate Around a Mid-M Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24612490,
+      "date": "2026-11-28",
+      "title": "Project Sovereign Genesis: Neural Skin Interface v2.0 (Gen-Hex), A Comprehensive CERN-OHL-S Technical Manifesto in Bio-Solar-Mechatronics (Parts 1\u20136)"
+    },
+    {
+      "id": 24611124,
+      "date": "2026-11-27",
+      "title": "PHANTOM Analysis of Planet Candidate TIC 233191240 (Lastovka et al. 2026): A 3.81627-Day Transiting Giant-Planet Candidate Around an M Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24600719,
+      "date": "2026-11-27",
+      "title": "JohanComparat/sys_mapping: sys_mapping 1.4.7 (documentation only)"
+    },
+    {
+      "id": 24600374,
+      "date": "2026-11-27",
+      "title": "Template maps for imaging and foreground systematics determination with sys_mapping"
+    },
+    {
+      "id": 24599190,
+      "date": "2026-11-27",
+      "title": "PHANTOM Analysis of Planet Candidate TIC 287151358 (Lastovka et al. 2026): A 1.45423-Day Transit Signal in TESS Photometry"
+    },
+    {
+      "id": 24598631,
+      "date": "2026-11-27",
+      "title": "PHANTOM Analysis of Planet Candidate TIC 219775604 (Lastovka et al. 2026): A 2.11915-Day Transit Signal in TESS Photometry"
+    },
+    {
+      "id": 24596982,
+      "date": "2026-11-27",
+      "title": "PHANTOM Analysis of Planet Candidate TIC 219774789 (Lastovka et al. 2026): A 2.55445-Day Transit Signal in TESS Photometry"
+    },
+    {
+      "id": 24587302,
+      "date": "2026-11-27",
+      "title": "Topological Kinematics of Open Star Clusters towards the Galactic Anticenter: A Complex Network Approach (Code and Data)"
+    },
+    {
+      "id": 24582771,
+      "date": "2026-11-27",
+      "title": "LVM  DAP RSP templates based on DESI"
+    },
+    {
+      "id": 24536025,
+      "date": "2026-11-26",
+      "title": "GD-1 A-grade Candidates and Top-1000 Spectroscopic Follow-up Catalogs"
+    },
+    {
+      "id": 24523014,
+      "date": "2026-11-25",
+      "title": "Catalogue, cell measurements and N-body mock tables for vertical breathing in the Milky Way bar region"
+    },
+    {
+      "id": 24447285,
+      "date": "2026-11-25",
+      "title": "The puzzle of the ancient stellar disc of the Large Magellanic Cloud: derived catalogues and posterior samples"
+    },
+    {
+      "id": 23913922,
+      "date": "2026-11-25",
+      "title": "Stellar parameters for ~65,000 OB stars in the Galactic disk from SDSS-V: electronic catalog (SDSS DR20)"
+    },
+    {
+      "id": 24532244,
+      "date": "2026-11-25",
+      "title": "The Alma catalog of OB stars. IV. A massive star census of the Magellanic Clouds System"
+    },
+    {
+      "id": 24514684,
+      "date": "2026-11-24",
+      "title": "The Gaia spectroscopic catalogue of exoplanet and host star parameters"
+    },
+    {
+      "id": 24514708,
+      "date": "2026-11-24",
+      "title": "Chemically Peculiar Stars in the Era of Large Spectroscopic Surveys"
+    },
+    {
+      "id": 24514686,
+      "date": "2026-11-24",
+      "title": "Accurate, Precise, and Homogeneous Exoplanet Host Star Parameters and Elemental Abundances"
+    },
+    {
+      "id": 24514698,
+      "date": "2026-11-24",
+      "title": "Gaia FGK Benchmark Stars: Impact of Spectral Resolution on Stellar Abundances"
+    },
+    {
+      "id": 24512433,
+      "date": "2026-11-24",
+      "title": "The first high-resolution view of Type II Cepheids: from stellar properties to the distance scale"
+    },
+    {
+      "id": 24510817,
+      "date": "2026-11-24",
+      "title": "The GAIA benchmark stars"
+    },
+    {
+      "id": 24510784,
+      "date": "2026-11-24",
+      "title": "Tracing Cosmic Enrichment Through Metal\u2011Poor Stars"
+    },
+    {
+      "id": 24512371,
+      "date": "2026-11-24",
+      "title": "Constraining Newtonian dynamics with Wide Binaries"
+    },
+    {
+      "id": 24512377,
+      "date": "2026-11-24",
+      "title": "Galactic Li evolution with correction from stellar evolution: Milky Way discs and Gaia-Sausage-Enceladus"
+    },
+    {
+      "id": 24510782,
+      "date": "2026-11-24",
+      "title": "Neutron-capture elements in Gaia-Sausage-Enceladus: From Sr to Th"
+    },
+    {
+      "id": 24510774,
+      "date": "2026-11-24",
+      "title": "Tracing Ba and Eu abundances across the Galactic disc from Gaia-ESO FLAMES/GIRAFFE spectra using the Cannon"
+    },
+    {
+      "id": 24510811,
+      "date": "2026-11-24",
+      "title": "3D non-LTE Na Abundances for the 1 Million Stars of GALAH DR4"
+    },
+    {
+      "id": 23749288,
+      "date": "2026-10-28",
+      "title": "The Gaia DR3 Galactic Star Cluster Stellar Population Catalog. I. An Automated Isochrone Fitting Pipeline and Stellar Population Diagnostics"
+    },
+    {
+      "id": 24481403,
+      "date": "2026-11-23",
+      "title": "The Initial Mass Function and Early Dynamical Evolution of Star Clusters in the Gaia DR3 Era"
+    },
+    {
+      "id": 24464405,
+      "date": "2026-11-23",
+      "title": "Present-day mass-function evolution in 2632 Gaia DR3 open clusters: a multiparametric q-Weibull description"
+    },
+    {
+      "id": 24466064,
+      "date": "2026-11-23",
+      "title": "Innovation intermediation: manuscript-derived analytical tables, coding framework and evidence-state data"
+    },
+    {
+      "id": 24462234,
+      "date": "2026-11-23",
+      "title": "Nearby M&M Binaries Uncovered with the Gaia Multipeak Fraction and Speckle Interferometry"
+    },
+    {
+      "id": 24453217,
+      "date": "2026-11-23",
+      "title": "The data for Kinematic and Chemical Evidence for Candidate Stellar Ejecta from Andromeda"
+    },
+    {
+      "id": 24454447,
+      "date": "2026-11-23",
+      "title": "TESS transit search of 4,600 nearby K and early-M dwarfs: pipeline, signal tables, vetting sheets, injection-recovery tests and the TIC 92134828 planet candidate"
+    },
+    {
+      "id": 24446754,
+      "date": "2026-11-22",
+      "title": "Linkage and 2013\u20132026 astrometry of an undesignated classical Kuiper Belt object in archival DECam data"
+    },
+    {
+      "id": 24447976,
+      "date": "2026-11-22",
+      "title": "PHANTOM Candidate TIC 288133137: A 3.45787-Day Transit Signal in TESS Photometry"
+    },
+    {
+      "id": 24444829,
+      "date": "2026-11-22",
+      "title": "GEOframe-PoMet: 1-km daily precipitation and air temperature for the Po River District (1991\u20132020)"
+    },
+    {
+      "id": 24440416,
+      "date": "2026-11-22",
+      "title": "occulta candidate catalogue: new eclipsing-binary and exoplanet candidates from TESS, K2 and Kepler"
+    },
+    {
+      "id": 24433462,
+      "date": "2026-11-22",
+      "title": "BA Thesis:Black Dolls and White Dolls From 1940 Through 1970: Their Impact Then on Black And White Children's Development"
+    },
+    {
+      "id": 24432646,
+      "date": "2026-11-22",
+      "title": "PHANTOM Candidate TIC 441115699: A 4.81794-Day Transiting Giant-Planet Candidate Around an M Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24431850,
+      "date": "2026-11-22",
+      "title": "486 Open Clusters and Candidates in the Dusty Galactic Disk"
+    },
+    {
+      "id": 24429917,
+      "date": "2026-11-21",
+      "title": "PHANTOM Candidate TIC 288674653: A 10.57705-Day Transiting Giant-Planet Candidate Around an M Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24379624,
+      "date": "2026-11-19",
+      "title": "EPI 369 FMAN_ Gobernatio Mentis FMAN_ Illatio FMAN_ Ratio FMAN_ Ratio Intueri FMAN_ Praecepta Ad LLM FMAN_II_"
+    },
+    {
+      "id": 24429673,
+      "date": "2026-11-21",
+      "title": "PHANTOM Candidate TIC 72516862: A 3.78681-Day Transiting Saturn-Size Candidate Around an M Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24428334,
+      "date": "2026-11-21",
+      "title": "PHANTOM Candidate TIC 418301338: A 4.39771-Day Transiting Giant-Planet Candidate Around an M Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24425763,
+      "date": "2026-11-21",
+      "title": "PHANTOM Candidate TIC 192718486: A 2.70480-Day Transiting Giant-Planet Candidate Around an M Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24424318,
+      "date": "2026-11-21",
+      "title": "occulta: a search of TESS, K2 and Kepler photometry for uncatalogued transiting planets and eclipsing binaries"
+    },
+    {
+      "id": 24423992,
+      "date": "2026-11-21",
+      "title": "PHANTOM Candidate TIC 38255492: A 15.57257-Day Transiting Giant-Planet Candidate Around an M Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24423941,
+      "date": "2026-11-21",
+      "title": "AsteroidPipeline.jl"
+    },
+    {
+      "id": 24416476,
+      "date": "2026-11-21",
+      "title": "Code and paper for: The dark companion of J0008+0128 need not be a supermassive neutron star"
+    },
+    {
+      "id": 24406341,
+      "date": "2026-11-20",
+      "title": "PHANTOM Candidate TIC 406537067: A 1.88683-Day Transiting Giant-Planet Candidate Around an M Dwarf in TESS Photometry"
+    },
+    {
+      "id": 24406067,
+      "date": "2026-11-20",
+      "title": "BOOK XVI: THE BIOLOGICAL INTELLIGENCE ENTITY AND THE HOST PARADOX: The 65-Million-Year Cenozoic Equation, Dual Erasure Protocols, Planetary Incubator Resilience, and the Strategic Unpredictability of Human Sovereignty"
+    },
+    {
+      "id": 24405107,
+      "date": "2026-11-20",
+      "title": "PHANTOM Candidate TIC 53548076: A 7.88507-Day Transiting Giant-Planet Candidate Around an M Dwarf in TESS Photometry"
+    },
+    {
+      "id": 21142202,
+      "date": "2026-07-02",
+      "title": "The Data for \"How is the Neptune Desert Populated? Insights from 20 Newly Validated Planets\""
+    },
+    {
+      "id": 24400348,
+      "date": "2026-11-20",
+      "title": "A massive star census of the Magellanic Clouds System"
+    },
+    {
+      "id": 20932892,
+      "date": "2026-06-26",
+      "title": "Characterisation of B-type stars in four young Galactic open clusters. II. Photometric variability with TESS and identification of pulsating stars"
+    },
+    {
+      "id": 24374364,
+      "date": "2026-11-19",
+      "title": "Data for \"Transition Zone from ExoEarth to ExoVenus: Critical Insight from Planets on the Edge\" Kaltenegger, Bohl, Novak, Lowry, ApJ, 2026"
+    },
+    {
+      "id": 24364326,
+      "date": "2026-11-17",
+      "title": "An ontology-based expert system to support semi-automated decision-making for inspection planning in construction by using the Gaia-X ecosystem"
+    },
+    {
+      "id": 24354748,
+      "date": "2026-11-18",
+      "title": "Jdaviz"
+    },
+    {
+      "id": 24351330,
+      "date": "2026-11-18",
+      "title": "Discovery and Classification of 96 SIMBAD-Unlisted Stellar Sources through PS1\u2013WISE Archival Data Mining"
+    },
+    {
+      "id": 24350750,
+      "date": "2026-11-18",
+      "title": "PHANTOM Candidate TIC 310024040: A 4.29181-Day Transit Signal in TESS Photometry"
+    },
+    {
+      "id": 24342152,
+      "date": "2026-11-18",
+      "title": "PHANTOM Candidate TIC 401320412: A 3.37775-Day Transiting Giant-Planet Candidate in TESS Photometry"
+    },
+    {
+      "id": 24325119,
+      "date": "2026-11-17",
+      "title": "PHANTOM Candidate TIC 256793573: A 2.79464-Day Transit Signal in TESS Photometry"
+    },
+    {
+      "id": 24319508,
+      "date": "2026-11-17",
+      "title": "RHMF model, residuals and outlier scores for the Gaia DR3 RVS spectra"
+    },
+    {
+      "id": 24319325,
+      "date": "2026-11-17",
+      "title": "Unresolved binaries from Gaia XP to SPHEREx: XPS emulator, calibration, catalogues and spbin"
+    },
+    {
+      "id": 24202529,
+      "date": "2026-11-13",
+      "title": "Plants for pollinators: a database of plant\u2013insect associations and plant traits"
+    },
+    {
+      "id": 24285345,
+      "date": "2026-11-16",
+      "title": "PHANTOM Candidate TIC 409529230: A 1.87746-Day Transit Signal in TESS Photometry"
+    },
+    {
+      "id": 24190089,
+      "date": "2026-11-13",
+      "title": "Forward model of the Gaia DR3 selection function \u2013 data products"
+    },
+    {
+      "id": 24250765,
+      "date": "2026-11-15",
+      "title": "vgrav: Radial\u2013vertical gravity decoupling in the Milky Way"
+    },
+    {
+      "id": 24246206,
+      "date": "2026-10-07",
+      "title": "Educa\u00e7\u00e3o especial e de surdos em Mo\u00e7ambique: Um olhar dos alunos surdos sobre a educa\u00e7\u00e3o nas escolas p\u00fablicas"
+    },
+    {
+      "id": 24955459,
+      "date": "2026-12-07",
+      "title": "66-Month Gaia DR4 EpochPhotometry and ZTF DR23 Discovery of a 5.1-Mag, 238-Day Achromatic Giant-Disk Occultation (DR4 4157697328037149440), Uncatalogued R CrB Carbon-Dust Stars, and Monster Ultracool M6-L0 Superflares Missed by gaiadr4.vari_flaring_star (AS-038)"
+    },
+    {
+      "id": 24948565,
+      "date": "2026-12-07",
+      "title": "Ein HLI-Puls am Periastron von Gaia BH1? Eine bedingte Vorhersage f\u00fcr 2027"
+    },
+    {
+      "id": 24930695,
+      "date": "2026-12-07",
+      "title": "Five-Modality GPU Cross-Modal Surprisal on 98,000 Gaia DR4 Stars: Untheorized-Object Stress Testing, Five All-Sky Anomaly Islands, Blind Gaia-BH12 and 1.27 M_sun Solar-Twin White-Dwarf Discovery, and the 90.4% ap_rvs Phantom Ultra-Metal-Poor Binary Trap (AS-022)"
+    },
+    {
+      "id": 24930395,
+      "date": "2026-12-07",
+      "title": "The gaiadr4.nss_masses Hot Subdwarf Omission Blind Spot, the P ~ 91 d Scan-Law Alias Trap, and an Evolutionary Eccentricity Dichotomy Across Dark sdB, M-Dwarf, and Lower-Mass-Gap Binaries (AS-014)"
+    },
+    {
+      "id": 24873199,
+      "date": "2026-12-05",
+      "title": "Data and code for \"TIC 398268505: An Eccentric M-dwarf Eclipsing Binary in a Gaia DR4 Triple\""
+    },
+    {
+      "id": 24825014,
+      "date": "2026-12-04",
+      "title": "Gaia DR4 3557553645007308800: data and code for an astrometry-only candidate dark companion of about 1.3 solar masses (submitted to RNAAS)"
+    },
+    {
+      "id": 24824526,
+      "date": "2026-12-04",
+      "title": "Gaia DR4 2092824730262458496: data and code for a candidate dark companion of about 1.4 solar masses (submitted to RNAAS)"
+    },
+    {
+      "id": 24812906,
+      "date": "2026-12-04",
+      "title": "Gaia DR4 3798169910636154368: data and code for a candidate 1.4 solar-mass dark companion (RNAAS note)"
+    },
+    {
+      "id": 24812458,
+      "date": "2026-12-04",
+      "title": "Gaia DR4 microlensing: a re-check for dark heavy lenses with rules fixed in advance (reproduction, null result on primordial-black-hole signatures, exploratory refit of GaiaDR4-ULENS-0826)"
+    },
+    {
+      "id": 24746097,
+      "date": "2026-12-02",
+      "title": "Gaia DR4 Day-0 Pre-Release Blind Protocol (v1): GaiaDR4-ManifoldAE Anomaly Ranking, ESA Catalogue Audit, and Archive-Respectful Zero-TAP Architecture"
+    },
+    {
+      "id": 24745092,
+      "date": "2026-12-02",
+      "title": "Gaia DR4 Day-0 Pre-Release Blind Protocol (v1): GaiaDR4-ManifoldAE Anomaly Ranking, ESA Catalogue Audit, and Archive-Respectful Zero-TAP Architecture"
+    }
+  ]
+}
