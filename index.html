@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Gaia DR4 3D Orbit Explorer | Two 5-Star Systems & an Invisible 1.4 M☉ Companion</title>
+  <meta name="description" content="Interactive 3D Keplerian explorer of three unrefereed Gaia DR4 discoveries: two 5-star hierarchical quintuples (SDSS J023012, LDS 690) and a dark 1.4 solar-mass companion (e = 0.7288)." />
+  <meta property="og:title" content="Gaia DR4 3D Orbit Explorer" />
+  <meta property="og:description" content="Drag, zoom, and reveal the invisible 1.4 solar-mass dark companion and two 5-star Matryoshka systems found in ESA Gaia DR4." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rpinho.github.io/planet-hunt/" />
+  <meta property="og:image" content="https://rpinho.github.io/planet-hunt/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@rpinho_sci" />
+  <meta name="twitter:title" content="Gaia DR4 3D Orbit Explorer" />
+  <meta name="twitter:description" content="Interactive 3D Keplerian models of two 5-star systems and an invisible 1.4 solar-mass dark companion found in ESA Gaia DR4." />
+  <meta name="twitter:image" content="https://rpinho.github.io/planet-hunt/og-preview.png" />
+  <style>
+    :root {
+      --bg: #04060d;
+      --panel: rgba(10, 15, 29, 0.76);
+      --panel-border: rgba(148, 178, 255, 0.16);
+      --text: #eef3ff;
+      --muted: #93a4c7;
+      --accent: #66b3ff;
+      --accent-glow: rgba(102, 179, 255, 0.32);
+      --gold: #ffcf6e;
+      --red: #ff6b57;
+      --purple: #a78bfa;
+      --green: #4ade80;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; height: 100%;
+      overflow: hidden;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+      touch-action: none;
+    }
+    canvas#scene {
+      position: fixed; inset: 0;
+      width: 100%; height: 100%;
+      display: block;
+      cursor: grab;
+    }
+    canvas#scene:active { cursor: grabbing; }
+
+    /* Top bar */
+    .topbar {
+      position: fixed;
+      top: 14px; left: 16px; right: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      z-index: 20;
+      pointer-events: none;
+    }
+    .brand {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      padding: 8px 14px;
+      border-radius: 999px;
+    }
+    .brand-dot {
+      width: 9px; height: 9px; border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+    }
+    .brand h1 {
+      font-size: 13px; font-weight: 650; letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .brand span {
+      font-size: 11px; color: var(--muted); font-weight: 500;
+    }
+
+    .tabs {
+      pointer-events: auto;
+      display: flex;
+      gap: 6px;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      padding: 5px;
+      border-radius: 999px;
+      overflow-x: auto;
+      max-width: 100%;
+    }
+    .tab {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+    .tab:hover { color: var(--text); }
+    .tab.active {
+      background: rgba(102, 179, 255, 0.18);
+      color: #fff;
+      box-shadow: inset 0 0 0 1px rgba(102, 179, 255, 0.45);
+    }
+    .tab .badge {
+      display: inline-block;
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: 999px;
+      margin-left: 6px;
+      background: rgba(255,255,255,0.08);
+      color: var(--gold);
+    }
+    .tab.active .badge { background: rgba(255,207,110,0.2); }
+
+    /* Hero center-top callout for Dark Companion reveal */
+    .hero-action {
+      position: fixed;
+      top: 72px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 20;
+      display: none;
+      align-items: center;
+      gap: 10px;
+    }
+    .hero-action.visible { display: flex; }
+    .reveal-btn {
+      border: 1px solid rgba(167, 139, 250, 0.65);
+      background: linear-gradient(135deg, rgba(88, 28, 135, 0.85), rgba(30, 58, 138, 0.85));
+      color: #fff;
+      font-size: 13px;
+      font-weight: 650;
+      padding: 10px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: 0 0 24px rgba(167, 139, 250, 0.35);
+      backdrop-filter: blur(10px);
+      transition: transform 0.15s ease, box-shadow 0.2s ease;
+    }
+    .reveal-btn:hover { transform: scale(1.03); box-shadow: 0 0 32px rgba(167, 139, 250, 0.55); }
+    .reveal-btn.revealed {
+      border-color: rgba(102, 179, 255, 0.55);
+      background: rgba(15, 23, 42, 0.85);
+      box-shadow: 0 0 18px rgba(102, 179, 255, 0.25);
+    }
+
+    /* Info card bottom-left */
+    .info-card {
+      position: fixed;
+      left: 16px;
+      bottom: 16px;
+      width: 370px;
+      max-width: calc(100vw - 32px);
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: 16px;
+      padding: 16px 18px;
+      z-index: 20;
+    }
+    .info-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .sys-title {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .sys-sub {
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .sys-desc {
+      font-size: 12.5px;
+      line-height: 1.48;
+      color: #c8d4ec;
+      margin-bottom: 12px;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .stat {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 10px;
+      padding: 7px 10px;
+    }
+    .stat-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+    .stat-val {
+      font-size: 13px;
+      font-weight: 650;
+      font-family: "SF Mono", "JetBrains Mono", Menlo, monospace;
+      color: #fff;
+    }
+    .stat-val.live { color: var(--gold); }
+    .links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #dbeafe;
+      text-decoration: none;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(102, 179, 255, 0.12);
+      border: 1px solid rgba(102, 179, 255, 0.28);
+      transition: background 0.15s ease;
+    }
+    .pill-link:hover { background: rgba(102, 179, 255, 0.24); }
+    .pill-link.verified {
+      color: #bbf7d0;
+      background: rgba(74, 222, 128, 0.12);
+      border-color: rgba(74, 222, 128, 0.3);
+    }
+
+    /* Controls bottom-right */
+    .controls {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      z-index: 20;
+    }
+    .ctrl-box {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: 14px;
+      padding: 10px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn {
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.06);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .btn:hover { background: rgba(255,255,255,0.14); }
+    .btn.active {
+      background: rgba(102, 179, 255, 0.22);
+      border-color: rgba(102, 179, 255, 0.55);
+      color: #fff;
+    }
+    .slider-wrap {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    input[type="range"] {
+      width: 92px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+    .hint {
+      font-size: 11px;
+      color: rgba(147, 164, 199, 0.72);
+      padding-right: 4px;
+    }
+    .collapse-btn {
+      display: none;
+      border: 0;
+      background: rgba(255,255,255,0.08);
+      color: var(--muted);
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    @media (max-width: 860px) {
+      .topbar { flex-direction: column; align-items: stretch; top: 8px; left: 8px; right: 8px; gap: 6px; }
+      .brand { justify-content: space-between; padding: 6px 12px; }
+      .tabs { justify-content: space-between; padding: 4px; gap: 3px; }
+      .tab { padding: 6px 8px; font-size: 11.5px; flex: 1; text-align: center; }
+      .tab .badge { display: none; }
+      .hero-action { top: 96px; }
+      .reveal-btn { font-size: 12px; padding: 8px 14px; }
+      .info-card {
+        left: 8px; right: 8px; bottom: 108px; width: auto;
+        padding: 10px 12px;
+        max-height: 46vh;
+        overflow-y: auto;
+      }
+      .info-card.collapsed {
+        bottom: 106px;
+        padding: 8px 12px;
+        overflow: hidden;
+      }
+      .info-card.collapsed .collapsible { display: none; }
+      .info-card.collapsed .sys-sub { margin-bottom: 0; font-size: 11px; }
+      .info-card.collapsed .sys-title { font-size: 13.5px; }
+      .collapse-btn { display: inline-block; flex-shrink: 0; }
+      .controls { left: 8px; right: 8px; bottom: 8px; align-items: stretch; gap: 6px; }
+      .ctrl-box { justify-content: space-between; padding: 6px 8px; gap: 5px; }
+      .btn { font-size: 11px; padding: 5px 8px; }
+      .slider-wrap { font-size: 11px; }
+      input[type="range"] { width: 64px; }
+      .hint { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <div class="topbar">
+    <div class="brand">
+      <div style="display:flex;align-items:center;gap:9px;">
+        <div class="brand-dot"></div>
+        <h1>Gaia DR4 3D Explorer</h1>
+      </div>
+      <span>@rpinho_sci</span>
+    </div>
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-sys="quintuple">SDSS J023012 <span class="badge">5 Stars</span></button>
+      <button class="tab" data-sys="dark">Dark Companion <span class="badge">1.4 M☉</span></button>
+      <button class="tab" data-sys="lds690">LDS 690 <span class="badge">5 Red Suns</span></button>
+    </div>
+  </div>
+
+  <div class="hero-action" id="heroAction">
+    <button class="reveal-btn" id="revealBtn">Reveal Invisible 1.4 M☉ Dark Companion</button>
+  </div>
+
+  <div class="info-card" id="infoCard">
+    <div class="info-header">
+      <div>
+        <div class="sys-title" id="sysTitle"></div>
+        <div class="sys-sub" id="sysSub"></div>
+      </div>
+      <button class="collapse-btn" id="collapseBtn">Hide</button>
+    </div>
+    <div class="collapsible">
+      <div class="sys-desc" id="sysDesc"></div>
+      <div class="stats-grid" id="statsGrid"></div>
+      <div class="links-row" id="linksRow"></div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <div class="ctrl-box" id="presetBox"></div>
+    <div class="ctrl-box">
+      <button class="btn" id="playBtn">Pause</button>
+      <div class="slider-wrap">
+        <span>Speed</span>
+        <input type="range" id="speedSlider" min="0.1" max="5" step="0.1" value="0.6" />
+        <span id="speedVal" style="min-width:28px;color:#fff;font-family:monospace;">0.6x</span>
+      </div>
+      <button class="btn active" id="labelsBtn">Labels</button>
+      <button class="btn active" id="trailsBtn">Orbits</button>
+    </div>
+    <div class="hint">Drag to rotate 3D camera • Scroll / pinch to zoom</div>
+  </div>
+
+  <script>
+    (() => {
+      const canvas = document.getElementById('scene');
+      const ctx = canvas.getContext('2d');
+
+      let W = 0, H = 0, DPR = Math.min(window.devicePixelRatio || 1, 2);
+      function isCompact() { return W <= 860; }
+      function resize() {
+        W = window.innerWidth;
+        H = window.innerHeight;
+        canvas.width = Math.round(W * DPR);
+        canvas.height = Math.round(H * DPR);
+        ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        if (isCompact() && !infoCard.dataset.userToggled) {
+          infoCard.classList.add('collapsed');
+          collapseBtn.textContent = 'Details ▾';
+        }
+      }
+      window.addEventListener('resize', resize);
+
+      // Background starfield (3D spherical shell)
+      const bgStars = Array.from({ length: 420 }, (_, i) => {
+        const theta = Math.random() * Math.PI * 2;
+        const phi = Math.acos(2 * Math.random() - 1);
+        const r = 900 + Math.random() * 600;
+        const huePick = Math.random();
+        let color = '#dce8ff';
+        if (huePick < 0.18) color = '#ffd9a8';
+        else if (huePick < 0.30) color = '#9fc5ff';
+        else if (huePick < 0.36) color = '#ffb4a2';
+        return {
+          x: r * Math.sin(phi) * Math.cos(theta),
+          y: r * Math.sin(phi) * Math.sin(theta),
+          z: r * Math.cos(phi),
+          size: 0.6 + Math.random() * 1.5,
+          alpha: 0.25 + Math.random() * 0.65,
+          color
+        };
+      });
+
+      // Exact Kepler equation solver: M = E - e * sin(E)
+      function solveKepler(M, e) {
+        let m = ((M % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI);
+        let E = e < 0.8 ? m : Math.PI;
+        for (let i = 0; i < 12; i++) {
+          const f = E - e * Math.sin(E) - m;
+          const fp = 1 - e * Math.cos(E);
+          const dE = f / fp;
+          E -= dE;
+          if (Math.abs(dE) < 1e-9) break;
+        }
+        return E;
+      }
+
+      // 3D position on Keplerian ellipse given orbital elements
+      function keplerPos(a, e, incDeg, omegaDeg, lanDeg, M) {
+        const E = solveKepler(M, e);
+        const cosE = Math.cos(E), sinE = Math.sin(E);
+        const xOrb = a * (cosE - e);
+        const yOrb = a * Math.sqrt(Math.max(0, 1 - e * e)) * sinE;
+
+        const inc = incDeg * Math.PI / 180;
+        const w = omegaDeg * Math.PI / 180;
+        const O = lanDeg * Math.PI / 180;
+
+        const cw = Math.cos(w), sw = Math.sin(w);
+        const ci = Math.cos(inc), si = Math.sin(inc);
+        const cO = Math.cos(O), sO = Math.sin(O);
+
+        const x1 = xOrb * cw - yOrb * sw;
+        const y1 = xOrb * sw + yOrb * cw;
+
+        const x2 = x1;
+        const y2 = y1 * ci;
+        const z2 = y1 * si;
+
+        return {
+          x: x2 * cO - y2 * sO,
+          y: x2 * sO + y2 * cO,
+          z: z2,
+          rNorm: 1 - e * cosE
+        };
+      }
+
+      function orbitPoints(a, e, incDeg, omegaDeg, lanDeg, offset, steps = 96) {
+        const pts = [];
+        for (let i = 0; i <= steps; i++) {
+          const E = (i / steps) * Math.PI * 2;
+          const M = E - e * Math.sin(E);
+          const p = keplerPos(a, e, incDeg, omegaDeg, lanDeg, M);
+          pts.push({ x: p.x + offset.x, y: p.y + offset.y, z: p.z + offset.z });
+        }
+        return pts;
+      }
+
+      // System definitions grounded in verified Gaia DR4 parameters
+      const SYSTEMS = {
+        quintuple: {
+          title: 'SDSS J023012.18-010106.8',
+          sub: '5-Star Matryoshka Quintuple • 429 ly • ((Aa + Ab) + Ac) + (Ba + Bb)',
+          desc: 'One point of light in Gaia DR3 resolved into five bound stars in Gaia DR4: a 15.06-day inner wobble (0.22 mas) nested inside a 3.82-year triple, paired with a 307-day eccentric binary 453 AU away. Independently verified on Gaia DR4 DataLink by @EmptySpaceLab.',
+          presets: [
+            { id: 'all', label: 'Full 5-Star System', yaw: 0.55, pitch: 0.42, dist: 520, tx: 0, ty: 0, tz: 0 },
+            { id: 'tripleA', label: 'Zoom: Triple A (15d + 3.8y)', yaw: 0.35, pitch: 0.32, dist: 215, tx: -125, ty: 0, tz: 0 },
+            { id: 'pairB', label: 'Zoom: Eccentric Pair B (307d)', yaw: -0.45, pitch: 0.48, dist: 210, tx: 145, ty: 0, tz: 0 }
+          ],
+          links: [
+            { label: 'GitHub Code & Data', url: 'https://github.com/rpinho/planet-hunt/tree/gaia-dr4-wave3-quintuple/gaia_dr4/wave3_quintuple' },
+            { label: 'Verified by @EmptySpaceLab', url: 'https://github.com/rubleseth/gaia-dr4-quintuple-verification', verified: true },
+            { label: '@rpinho_sci', url: 'https://x.com/rpinho_sci/status/2130013638169682378' }
+          ],
+          baseStats: [
+            { k: 'Distance', v: '131.4 pc (429 ly)' },
+            { k: 'Total Mass', v: '2.491 M☉ (5 stars)' },
+            { k: 'Inner Wobble', v: '15.06 d (0.22 mas)' },
+            { k: 'Stability Margin', v: '11.8x (MA01)' }
+          ]
+        },
+        dark: {
+          title: 'Gaia DR4 7785921009746688',
+          sub: 'Invisible 1.40 M☉ Dark Companion Candidate • 896 ly • e = 0.7288',
+          desc: 'A sun-like G-star (1.12 M☉) whipped around an unseen 1.40 M☉ object every 4.82 years on a razor-sharp e = 0.7288 slingshot orbit (flux ratio = 0.020). Use the toggle at the top to switch between Telescope View and revealing the hidden dark mass.',
+          presets: [
+            { id: 'slingshot', label: 'Slingshot Overview', yaw: 0.62, pitch: 0.52, dist: 380, tx: 0, ty: 0, tz: 0 },
+            { id: 'periastron', label: 'Periastron Close-Up', yaw: 0.15, pitch: 0.25, dist: 195, tx: -35, ty: 0, tz: 0 }
+          ],
+          links: [
+            { label: 'GitHub Code & Referee Audit', url: 'https://github.com/rpinho/planet-hunt/tree/gaia-dr4-wave6-ns-and-quintuple/gaia_dr4/wave6_ns_and_quintuple' },
+            { label: 'Watch Cinema Video', url: 'https://x.com/rpinho_sci/status/2130400625045164211' },
+            { label: '@rpinho_sci', url: 'https://x.com/rpinho_sci' }
+          ],
+          baseStats: [
+            { k: 'Dark Mass M2', v: '1.395 ± 0.058 M☉' },
+            { k: 'Orbital Period', v: '1,761.2 d (4.82 yr)' },
+            { k: 'Eccentricity', v: '0.7288 (Slingshot)' },
+            { k: 'Live Star Speed', v: '—', live: true }
+          ]
+        },
+        lds690: {
+          title: 'LDS 690 (WDS 19549-6726)',
+          sub: 'Five Red-Dwarf Suns • 193 ly • (2 + 1) + 2 Hierarchy',
+          desc: 'Previously cataloged as just a 2-star Luyten visual pair 703 AU apart. Gaia DR4 astrometry and spectroscopy independently resolve Component A into a 3-star red-dwarf triple (88.3 d + 1,974 d) and Component B into an eccentric 68.3-day pair (e = 0.582).',
+          presets: [
+            { id: 'all', label: 'Full 5-Red-Sun System', yaw: 0.5, pitch: 0.45, dist: 500, tx: 0, ty: 0, tz: 0 },
+            { id: 'redA', label: 'Zoom: Red Triple A', yaw: 0.3, pitch: 0.35, dist: 210, tx: -130, ty: 0, tz: 0 },
+            { id: 'redB', label: 'Zoom: Red Pair B (e=0.58)', yaw: -0.5, pitch: 0.42, dist: 205, tx: 140, ty: 0, tz: 0 }
+          ],
+          links: [
+            { label: 'GitHub Code & Referee Audit', url: 'https://github.com/rpinho/planet-hunt/tree/gaia-dr4-wave6-ns-and-quintuple/gaia_dr4/wave6_ns_and_quintuple' },
+            { label: 'Watch LDS 690 Video', url: 'https://x.com/rpinho_sci/status/2130448360884654280' },
+            { label: '@rpinho_sci', url: 'https://x.com/rpinho_sci' }
+          ],
+          baseStats: [
+            { k: 'Distance', v: '59.28 pc (193 ly)' },
+            { k: 'Wide Separation', v: '11.86" (703 AU)' },
+            { k: 'Triple A Periods', v: '88.3 d + 1,974 d' },
+            { k: 'Pair B Orbit', v: '68.3 d (e = 0.582)' }
+          ]
+        }
+      };
+
+      // State
+      let currentSys = 'quintuple';
+      let playing = true;
+      let speed = 0.6;
+      let showLabels = true;
+      let showOrbits = true;
+      let darkRevealed = false;
+      let simTime = 0;
+
+      // Smooth camera with target interpolation
+      const cam = {
+        yaw: 0.55, pitch: 0.42, dist: 520, tx: 0, ty: 0, tz: 0,
+        tyaw: 0.55, tpitch: 0.42, tdist: 520, ttx: 0, tty: 0, ttz: 0
+      };
+
+      function applyPreset(p) {
+        cam.tyaw = p.yaw;
+        cam.tpitch = p.pitch;
+        cam.tdist = p.dist;
+        cam.ttx = p.tx;
+        cam.tty = p.ty;
+        cam.ttz = p.tz;
+      }
+
+      // UI wiring
+      const sysTitle = document.getElementById('sysTitle');
+      const sysSub = document.getElementById('sysSub');
+      const sysDesc = document.getElementById('sysDesc');
+      const statsGrid = document.getElementById('statsGrid');
+      const linksRow = document.getElementById('linksRow');
+      const presetBox = document.getElementById('presetBox');
+      const heroAction = document.getElementById('heroAction');
+      const revealBtn = document.getElementById('revealBtn');
+      const playBtn = document.getElementById('playBtn');
+      const speedSlider = document.getElementById('speedSlider');
+      const speedVal = document.getElementById('speedVal');
+      const labelsBtn = document.getElementById('labelsBtn');
+      const trailsBtn = document.getElementById('trailsBtn');
+      const infoCard = document.getElementById('infoCard');
+      const collapseBtn = document.getElementById('collapseBtn');
+
+      let liveStatEl = null;
+
+      function selectSystem(key) {
+        currentSys = key;
+        trailHistory.clear();
+        const s = SYSTEMS[key];
+        document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.sys === key));
+        sysTitle.textContent = s.title;
+        sysSub.textContent = s.sub;
+        sysDesc.textContent = s.desc;
+
+        statsGrid.innerHTML = '';
+        liveStatEl = null;
+        s.baseStats.forEach(st => {
+          const div = document.createElement('div');
+          div.className = 'stat';
+          div.innerHTML = `<div class="stat-label">${st.k}</div><div class="stat-val ${st.live ? 'live' : ''}">${st.v}</div>`;
+          statsGrid.appendChild(div);
+          if (st.live) liveStatEl = div.querySelector('.stat-val');
+        });
+
+        linksRow.innerHTML = '';
+        s.links.forEach(lk => {
+          const a = document.createElement('a');
+          a.className = 'pill-link' + (lk.verified ? ' verified' : '');
+          a.href = lk.url;
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.textContent = lk.label + ' ↗';
+          linksRow.appendChild(a);
+        });
+
+        presetBox.innerHTML = '';
+        s.presets.forEach((p, idx) => {
+          const b = document.createElement('button');
+          b.className = 'btn' + (idx === 0 ? ' active' : '');
+          b.textContent = p.label;
+          b.onclick = () => {
+            presetBox.querySelectorAll('.btn').forEach(x => x.classList.remove('active'));
+            b.classList.add('active');
+            applyPreset(p);
+          };
+          presetBox.appendChild(b);
+        });
+        applyPreset(s.presets[0]);
+
+        if (key === 'dark') {
+          darkRevealed = false;
+          updateRevealBtn();
+          heroAction.classList.add('visible');
+        } else {
+          heroAction.classList.remove('visible');
+        }
+      }
+
+      function updateRevealBtn() {
+        if (darkRevealed) {
+          revealBtn.textContent = 'Hide Dark Mass (Switch to Telescope View)';
+          revealBtn.classList.add('revealed');
+        } else {
+          revealBtn.textContent = 'Reveal Invisible 1.4 M☉ Dark Companion';
+          revealBtn.classList.remove('revealed');
+        }
+      }
+
+      revealBtn.onclick = () => {
+        darkRevealed = !darkRevealed;
+        updateRevealBtn();
+      };
+
+      document.querySelectorAll('.tab').forEach(btn => {
+        btn.onclick = () => selectSystem(btn.dataset.sys);
+      });
+
+      playBtn.onclick = () => {
+        playing = !playing;
+        playBtn.textContent = playing ? 'Pause' : 'Play';
+      };
+      speedSlider.oninput = () => {
+        speed = parseFloat(speedSlider.value);
+        speedVal.textContent = speed.toFixed(1) + 'x';
+      };
+      labelsBtn.onclick = () => {
+        showLabels = !showLabels;
+        labelsBtn.classList.toggle('active', showLabels);
+      };
+      trailsBtn.onclick = () => {
+        showOrbits = !showOrbits;
+        trailsBtn.classList.toggle('active', showOrbits);
+      };
+      collapseBtn.onclick = () => {
+        infoCard.dataset.userToggled = '1';
+        infoCard.classList.toggle('collapsed');
+        collapseBtn.textContent = infoCard.classList.contains('collapsed') ? 'Details ▾' : 'Hide ▴';
+      };
+      resize();
+
+      // Pointer drag & zoom
+      let dragging = false, lastX = 0, lastY = 0, pinchDist = 0;
+      canvas.addEventListener('pointerdown', e => {
+        dragging = true; lastX = e.clientX; lastY = e.clientY;
+        canvas.setPointerCapture(e.pointerId);
+      });
+      canvas.addEventListener('pointermove', e => {
+        if (!dragging) return;
+        const dx = e.clientX - lastX;
+        const dy = e.clientY - lastY;
+        lastX = e.clientX; lastY = e.clientY;
+        cam.tyaw += dx * 0.0065;
+        cam.tpitch = Math.max(-1.35, Math.min(1.35, cam.tpitch + dy * 0.0065));
+      });
+      canvas.addEventListener('pointerup', () => { dragging = false; });
+      canvas.addEventListener('pointercancel', () => { dragging = false; });
+      canvas.addEventListener('wheel', e => {
+        e.preventDefault();
+        cam.tdist = Math.max(95, Math.min(950, cam.tdist * (1 + e.deltaY * 0.0012)));
+      }, { passive: false });
+
+      canvas.addEventListener('touchstart', e => {
+        if (e.touches.length === 2) {
+          pinchDist = Math.hypot(
+            e.touches[0].clientX - e.touches[1].clientX,
+            e.touches[0].clientY - e.touches[1].clientY
+          );
+        }
+      }, { passive: true });
+      canvas.addEventListener('touchmove', e => {
+        if (e.touches.length === 2) {
+          const d = Math.hypot(
+            e.touches[0].clientX - e.touches[1].clientX,
+            e.touches[0].clientY - e.touches[1].clientY
+          );
+          if (pinchDist > 0) {
+            cam.tdist = Math.max(95, Math.min(950, cam.tdist * (pinchDist / d)));
+          }
+          pinchDist = d;
+        }
+      }, { passive: true });
+
+      // 3D projection (auto-centers in visible viewport above mobile HUD)
+      function project(x, y, z) {
+        const rx = x - cam.tx, ry = y - cam.ty, rz = z - cam.tz;
+        const cy = Math.cos(cam.yaw), sy = Math.sin(cam.yaw);
+        const cp = Math.cos(cam.pitch), sp = Math.sin(cam.pitch);
+
+        // Rotate around Y (yaw) then X (pitch)
+        const x1 = rx * cy - rz * sy;
+        const z1 = rx * sy + rz * cy;
+        const y2 = ry * cp - z1 * sp;
+        const compactScale = isCompact() ? 1.28 : 1.0;
+        const z2 = ry * sp + z1 * cp + cam.dist * compactScale;
+
+        const fov = Math.min(W, H) * (isCompact() ? 1.15 : 0.92);
+        if (z2 <= 10) return null;
+        const scale = fov / z2;
+        const cyScreen = isCompact() ? H * 0.41 : H * 0.48;
+        return {
+          sx: W * 0.5 + x1 * scale,
+          sy: cyScreen - y2 * scale,
+          depth: z2,
+          scale
+        };
+      }
+
+      // Luminous comet-like orbital motion trail
+      const trailHistory = new Map();
+      function recordAndDrawTrail(key, pos, colorRgb) {
+        if (!showOrbits) return;
+        let arr = trailHistory.get(key);
+        if (!arr) { arr = []; trailHistory.set(key, arr); }
+        arr.push({ x: pos.x, y: pos.y, z: pos.z });
+        if (arr.length > 36) arr.shift();
+        if (arr.length < 3) return;
+        ctx.save();
+        ctx.lineCap = 'round';
+        for (let i = 1; i < arr.length; i++) {
+          const p0 = project(arr[i - 1].x, arr[i - 1].y, arr[i - 1].z);
+          const p1 = project(arr[i].x, arr[i].y, arr[i].z);
+          if (!p0 || !p1) continue;
+          const frac = i / arr.length;
+          ctx.strokeStyle = `rgba(${colorRgb}, ${(frac * frac * 0.72).toFixed(3)})`;
+          ctx.lineWidth = 0.8 + frac * 2.4;
+          ctx.beginPath();
+          ctx.moveTo(p0.sx, p0.sy);
+          ctx.lineTo(p1.sx, p1.sy);
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+
+      function drawOrbit(pts, color, width = 1.4, dashed = false) {
+        if (!showOrbits) return;
+        ctx.save();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = width;
+        if (dashed) ctx.setLineDash([5, 5]);
+        ctx.beginPath();
+        let started = false;
+        for (let i = 0; i < pts.length; i++) {
+          const p = project(pts[i].x, pts[i].y, pts[i].z);
+          if (!p) { started = false; continue; }
+          if (!started) { ctx.moveTo(p.sx, p.sy); started = true; }
+          else ctx.lineTo(p.sx, p.sy);
+        }
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      function drawStar(body) {
+        const p = project(body.x, body.y, body.z);
+        if (!p) return;
+        const r = Math.max(2.6, body.radius * p.scale * 0.55);
+
+        if (body.isDark) {
+          if (!darkRevealed) return;
+          // Gravitational lensing halo + dark compact core
+          const g = ctx.createRadialGradient(p.sx, p.sy, r * 0.7, p.sx, p.sy, r * 4.4);
+          g.addColorStop(0, 'rgba(167, 139, 250, 0.0)');
+          g.addColorStop(0.28, 'rgba(167, 139, 250, 0.85)');
+          g.addColorStop(0.55, 'rgba(99, 102, 241, 0.25)');
+          g.addColorStop(1, 'rgba(0, 0, 0, 0)');
+          ctx.fillStyle = g;
+          ctx.beginPath();
+          ctx.arc(p.sx, p.sy, r * 4.4, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Dark core
+          ctx.fillStyle = '#05060c';
+          ctx.beginPath();
+          ctx.arc(p.sx, p.sy, r * 1.15, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(196, 181, 253, 0.9)';
+          ctx.lineWidth = 1.6;
+          ctx.stroke();
+        } else {
+          // Outer volumetric bloom
+          const glowR = r * (body.glow || 4.8);
+          const g = ctx.createRadialGradient(p.sx, p.sy, 0, p.sx, p.sy, glowR);
+          g.addColorStop(0, '#ffffff');
+          g.addColorStop(0.18, body.color);
+          g.addColorStop(0.48, body.glowColor);
+          g.addColorStop(1, 'rgba(0,0,0,0)');
+          ctx.save();
+          ctx.globalCompositeOperation = 'lighter';
+          ctx.fillStyle = g;
+          ctx.beginPath();
+          ctx.arc(p.sx, p.sy, glowR, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+
+          // Crisp hot photosphere + subtle 4-point telescope diffraction spikes
+          ctx.save();
+          ctx.globalCompositeOperation = 'lighter';
+          const spikeLen = r * 2.6;
+          const sg1 = ctx.createLinearGradient(p.sx - spikeLen, p.sy, p.sx + spikeLen, p.sy);
+          sg1.addColorStop(0, 'rgba(255,255,255,0)');
+          sg1.addColorStop(0.5, 'rgba(255,255,255,0.55)');
+          sg1.addColorStop(1, 'rgba(255,255,255,0)');
+          ctx.strokeStyle = sg1;
+          ctx.lineWidth = 1.0;
+          ctx.beginPath();
+          ctx.moveTo(p.sx - spikeLen, p.sy);
+          ctx.lineTo(p.sx + spikeLen, p.sy);
+          ctx.stroke();
+
+          const sg2 = ctx.createLinearGradient(p.sx, p.sy - spikeLen, p.sx, p.sy + spikeLen);
+          sg2.addColorStop(0, 'rgba(255,255,255,0)');
+          sg2.addColorStop(0.5, 'rgba(255,255,255,0.55)');
+          sg2.addColorStop(1, 'rgba(255,255,255,0)');
+          ctx.strokeStyle = sg2;
+          ctx.beginPath();
+          ctx.moveTo(p.sx, p.sy - spikeLen);
+          ctx.lineTo(p.sx, p.sy + spikeLen);
+          ctx.stroke();
+          ctx.restore();
+
+          ctx.fillStyle = '#ffffff';
+          ctx.beginPath();
+          ctx.arc(p.sx, p.sy, Math.max(2.0, r * 0.68), 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        if (showLabels && body.label) {
+          return { x: p.sx, y: p.sy + r + 13, text: body.label, isDark: !!body.isDark };
+        }
+        return null;
+      }
+
+      function drawLabelsAvoidOverlap(items) {
+        if (!items.length) return;
+        ctx.save();
+        ctx.font = '600 11.5px -apple-system, BlinkMacSystemFont, "Inter", sans-serif';
+        const boxes = items.map(it => {
+          const w = ctx.measureText(it.text).width + 14;
+          const h = 18;
+          return { ...it, w, h, lx: it.x, ly: it.y };
+        });
+        // Sort top-to-bottom and nudge any overlapping pills apart vertically
+        boxes.sort((a, b) => a.ly - b.ly);
+        for (let pass = 0; pass < 4; pass++) {
+          for (let i = 0; i < boxes.length; i++) {
+            for (let j = i + 1; j < boxes.length; j++) {
+              const a = boxes[i], b = boxes[j];
+              const dx = Math.abs(a.lx - b.lx);
+              const dy = Math.abs(a.ly - b.ly);
+              if (dx < (a.w + b.w) * 0.52 && dy < 20) {
+                const push = (20 - dy) * 0.55;
+                a.ly -= push;
+                b.ly += push;
+              }
+            }
+          }
+        }
+        for (const b of boxes) {
+          ctx.fillStyle = 'rgba(4, 6, 13, 0.76)';
+          ctx.beginPath();
+          ctx.roundRect(b.lx - b.w / 2, b.ly - 11, b.w, 18, 5);
+          ctx.fill();
+          ctx.fillStyle = b.isDark ? '#d8b4fe' : '#e2ecff';
+          ctx.textAlign = 'center';
+          ctx.fillText(b.text, b.lx, b.ly + 2);
+        }
+        ctx.restore();
+      }
+
+      // Build frame bodies & orbits per system
+      function buildScene(t) {
+        const bodies = [];
+        const orbits = [];
+
+        if (currentSys === 'quintuple') {
+          const centerA = { x: -125, y: 0, z: 0 };
+          const centerB = { x: 145, y: 0, z: 0 };
+
+          // Wide separation dashed tether (453 AU)
+          orbits.push({
+            pts: [centerA, centerB],
+            color: 'rgba(148, 178, 255, 0.16)',
+            width: 1.1,
+            dashed: true
+          });
+
+          // Component A: Outer 1394d (e=0.195, i=81.1° -> tilted nicely in 3D)
+          const mAab = 1.107, mAc = 0.266, mAtot = mAab + mAc;
+          const aOut = 88;
+          const M_out = t * 0.32;
+          const pOut = keplerPos(aOut, 0.195, 58, 20, 15, M_out);
+          const posAab = {
+            x: centerA.x - pOut.x * (mAc / mAtot),
+            y: centerA.y - pOut.y * (mAc / mAtot),
+            z: centerA.z - pOut.z * (mAc / mAtot)
+          };
+          const posAc = {
+            x: centerA.x + pOut.x * (mAab / mAtot),
+            y: centerA.y + pOut.y * (mAab / mAtot),
+            z: centerA.z + pOut.z * (mAab / mAtot)
+          };
+          orbits.push({ pts: orbitPoints(aOut * (mAab / mAtot), 0.195, 58, 20, 15, centerA), color: 'rgba(255, 130, 110, 0.36)', width: 1.4 });
+          orbits.push({ pts: orbitPoints(aOut * (mAc / mAtot), 0.195, 58, 200, 15, centerA), color: 'rgba(255, 212, 128, 0.28)', width: 1.2 });
+
+          // Inner 15.06d binary (Aa 0.902 + Ab 0.205)
+          const aIn = 22;
+          const M_in = t * 2.6;
+          const pIn = keplerPos(aIn, 0.126, 22, 0, 40, M_in);
+          const posAa = {
+            x: posAab.x - pIn.x * (0.205 / 1.107),
+            y: posAab.y - pIn.y * (0.205 / 1.107),
+            z: posAab.z - pIn.z * (0.205 / 1.107)
+          };
+          const posAb = {
+            x: posAab.x + pIn.x * (0.902 / 1.107),
+            y: posAab.y + pIn.y * (0.902 / 1.107),
+            z: posAab.z + pIn.z * (0.902 / 1.107)
+          };
+          orbits.push({ pts: orbitPoints(aIn * (0.902 / 1.107), 0.126, 22, 0, 40, posAab, 48), color: 'rgba(102, 179, 255, 0.5)', width: 1.3 });
+
+          bodies.push({ ...posAa, radius: 13, color: '#fff3c4', glowColor: 'rgba(255, 209, 102, 0.55)', label: 'Aa (0.90 M☉)' });
+          bodies.push({ ...posAb, radius: 6.5, color: '#ff8a65', glowColor: 'rgba(255, 107, 87, 0.5)', label: 'Ab (0.21 M☉ • 15d)' });
+          bodies.push({ ...posAc, radius: 7.5, color: '#ff7043', glowColor: 'rgba(255, 92, 66, 0.5)', label: 'Ac (0.27 M☉ • 3.8y)' });
+
+          // Component B: 307d eccentric binary (e = 0.570, Ba 0.793 + Bb 0.325)
+          const aB = 68;
+          const M_B = t * 0.95;
+          const pB = keplerPos(aB, 0.570, 28.5, 45, -20, M_B);
+          const posBa = {
+            x: centerB.x - pB.x * (0.325 / 1.118),
+            y: centerB.y - pB.y * (0.325 / 1.118),
+            z: centerB.z - pB.z * (0.325 / 1.118)
+          };
+          const posBb = {
+            x: centerB.x + pB.x * (0.793 / 1.118),
+            y: centerB.y + pB.y * (0.793 / 1.118),
+            z: centerB.z + pB.z * (0.793 / 1.118)
+          };
+          orbits.push({ pts: orbitPoints(aB * (0.793 / 1.118), 0.570, 28.5, 45, -20, centerB), color: 'rgba(255, 150, 120, 0.4)', width: 1.4 });
+          orbits.push({ pts: orbitPoints(aB * (0.325 / 1.118), 0.570, 28.5, 225, -20, centerB), color: 'rgba(255, 214, 153, 0.32)', width: 1.2 });
+
+          bodies.push({ ...posBa, radius: 11.5, color: '#ffe0a3', glowColor: 'rgba(255, 186, 92, 0.55)', label: 'Ba (0.79 M☉)' });
+          bodies.push({ ...posBb, radius: 8.0, color: '#ff7d5c', glowColor: 'rgba(255, 100, 74, 0.5)', label: 'Bb (0.33 M☉ • 307d)' });
+        }
+
+        else if (currentSys === 'dark') {
+          // Gaia DR4 7785921009746688: M1 = 1.121 Msun, M2 = 1.395 Msun, e = 0.7288, P = 1761.2 d
+          const m1 = 1.121, m2 = 1.395, mtot = m1 + m2;
+          const aRel = 165;
+          const e = 0.7288;
+          const M = t * 0.55;
+          const pRel = keplerPos(aRel, e, 24, 18, 0, M);
+
+          const pos1 = {
+            x: -pRel.x * (m2 / mtot),
+            y: -pRel.y * (m2 / mtot),
+            z: -pRel.z * (m2 / mtot)
+          };
+          const pos2 = {
+            x: pRel.x * (m1 / mtot),
+            y: pRel.y * (m1 / mtot),
+            z: pRel.z * (m1 / mtot)
+          };
+
+          // Live orbital velocity of star 1 (km/s): v1 = sqrt(G M / a_rel * (2/r - 1)) * (m2/mtot)
+          // For P=1761.2d, Mtot=2.516 Msun -> a_rel = 3.884 AU, v_circ = 23.95 km/s, v1_scale = 13.28 km/s
+          const v1 = 13.28 * Math.sqrt(Math.max(0.05, 2 / pRel.rNorm - 1));
+          if (liveStatEl) {
+            liveStatEl.textContent = v1.toFixed(1) + ' km/s' + (v1 > 24 ? ' ⚡' : '');
+          }
+
+          // Visible G-star orbit always shown
+          orbits.push({
+            pts: orbitPoints(aRel * (m2 / mtot), e, 24, 198, 0, { x: 0, y: 0, z: 0 }, 128),
+            color: 'rgba(255, 214, 118, 0.45)',
+            width: 1.7
+          });
+
+          // Dark companion orbit only when revealed
+          if (darkRevealed) {
+            orbits.push({
+              pts: orbitPoints(aRel * (m1 / mtot), e, 24, 18, 0, { x: 0, y: 0, z: 0 }, 128),
+              color: 'rgba(167, 139, 250, 0.55)',
+              width: 1.6,
+              dashed: true
+            });
+            // Gravity tether line
+            orbits.push({
+              pts: [pos1, pos2],
+              color: 'rgba(167, 139, 250, 0.35)',
+              width: 1.2,
+              dashed: true
+            });
+          }
+
+          bodies.push({
+            ...pos1,
+            radius: 15,
+            color: '#fff2be',
+            glowColor: 'rgba(255, 200, 87, 0.62)',
+            glow: 5.5,
+            label: 'Visible G-Star (1.12 M☉)'
+          });
+          bodies.push({
+            ...pos2,
+            radius: 11,
+            isDark: true,
+            label: 'Dark Companion (1.40 M☉ • Invisible)'
+          });
+        }
+
+        else if (currentSys === 'lds690') {
+          // LDS 690: 5 Red-Dwarf Suns, (2+1)+2, 703 AU apart
+          const centerA = { x: -130, y: 0, z: 0 };
+          const centerB = { x: 140, y: 0, z: 0 };
+
+          orbits.push({ pts: [centerA, centerB], color: 'rgba(255, 110, 88, 0.16)', width: 1.1, dashed: true });
+
+          // Triple A: 88.3d inner (e=0.086) + 1974d outer (e=0.187)
+          const aOut = 84;
+          const pOut = keplerPos(aOut, 0.187, 42, 30, 10, t * 0.30);
+          const posAab = { x: centerA.x - pOut.x * 0.32, y: centerA.y - pOut.y * 0.32, z: centerA.z - pOut.z * 0.32 };
+          const posAc  = { x: centerA.x + pOut.x * 0.68, y: centerA.y + pOut.y * 0.68, z: centerA.z + pOut.z * 0.68 };
+          orbits.push({ pts: orbitPoints(aOut * 0.68, 0.187, 42, 30, 10, centerA), color: 'rgba(255, 107, 87, 0.4)', width: 1.4 });
+          orbits.push({ pts: orbitPoints(aOut * 0.32, 0.187, 42, 210, 10, centerA), color: 'rgba(255, 160, 120, 0.3)', width: 1.2 });
+
+          const aIn = 23;
+          const pIn = keplerPos(aIn, 0.086, 15, 0, 25, t * 2.1);
+          const posAa = { x: posAab.x - pIn.x * 0.42, y: posAab.y - pIn.y * 0.42, z: posAab.z - pIn.z * 0.42 };
+          const posAb = { x: posAab.x + pIn.x * 0.58, y: posAab.y + pIn.y * 0.58, z: posAab.z + pIn.z * 0.58 };
+          orbits.push({ pts: orbitPoints(aIn * 0.58, 0.086, 15, 0, 25, posAab, 48), color: 'rgba(255, 138, 101, 0.55)', width: 1.3 });
+
+          bodies.push({ ...posAa, radius: 10.5, color: '#ff8a65', glowColor: 'rgba(255, 82, 56, 0.58)', label: 'Aa (M-Dwarf)' });
+          bodies.push({ ...posAb, radius: 7.5,  color: '#ff6e40', glowColor: 'rgba(235, 64, 52, 0.52)', label: 'Ab (88.3d)' });
+          bodies.push({ ...posAc, radius: 8.5,  color: '#ff7043', glowColor: 'rgba(244, 67, 54, 0.52)', label: 'Ac (1,974d)' });
+
+          // Pair B: 68.3d eccentric (e = 0.582)
+          const aB = 64;
+          const pB = keplerPos(aB, 0.582, 34, 60, -25, t * 2.4);
+          const posBa = { x: centerB.x - pB.x * 0.40, y: centerB.y - pB.y * 0.40, z: centerB.z - pB.z * 0.40 };
+          const posBb = { x: centerB.x + pB.x * 0.60, y: centerB.y + pB.y * 0.60, z: centerB.z + pB.z * 0.60 };
+          orbits.push({ pts: orbitPoints(aB * 0.60, 0.582, 34, 60, -25, centerB), color: 'rgba(255, 110, 88, 0.45)', width: 1.4 });
+          orbits.push({ pts: orbitPoints(aB * 0.40, 0.582, 34, 240, -25, centerB), color: 'rgba(255, 165, 120, 0.35)', width: 1.2 });
+
+          bodies.push({ ...posBa, radius: 10.0, color: '#ff9068', glowColor: 'rgba(255, 88, 56, 0.56)', label: 'Ba (M-Dwarf)' });
+          bodies.push({ ...posBb, radius: 7.5,  color: '#ff5252', glowColor: 'rgba(229, 57, 53, 0.52)', label: 'Bb (68.3d • e=0.58)' });
+        }
+
+        return { bodies, orbits };
+      }
+
+      // Main animation loop
+      let lastTs = performance.now();
+      function frame(ts) {
+        const dt = Math.min(0.05, (ts - lastTs) / 1000);
+        lastTs = ts;
+        if (playing) simTime += dt * speed;
+
+        // Gentle camera easing
+        const k = 1 - Math.exp(-dt * 6.5);
+        cam.yaw += (cam.tyaw - cam.yaw) * k;
+        cam.pitch += (cam.tpitch - cam.pitch) * k;
+        cam.dist += (cam.tdist - cam.dist) * k;
+        cam.tx += (cam.ttx - cam.tx) * k;
+        cam.ty += (cam.tty - cam.ty) * k;
+        cam.tz += (cam.ttz - cam.tz) * k;
+
+        // Slow subtle drift when not dragging
+        if (!dragging && playing) {
+          cam.tyaw += dt * 0.045;
+        }
+
+        // Cosmic background gradient
+        const bgGrad = ctx.createRadialGradient(W * 0.5, H * 0.45, 20, W * 0.5, H * 0.5, Math.max(W, H) * 0.8);
+        if (currentSys === 'lds690') {
+          bgGrad.addColorStop(0, '#14080d');
+          bgGrad.addColorStop(0.55, '#07060d');
+          bgGrad.addColorStop(1, '#03040a');
+        } else if (currentSys === 'dark') {
+          bgGrad.addColorStop(0, '#0e0a1e');
+          bgGrad.addColorStop(0.55, '#060814');
+          bgGrad.addColorStop(1, '#03040a');
+        } else {
+          bgGrad.addColorStop(0, '#0a1226');
+          bgGrad.addColorStop(0.55, '#050814');
+          bgGrad.addColorStop(1, '#03040a');
+        }
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, W, H);
+
+        // Background starfield
+        for (let i = 0; i < bgStars.length; i++) {
+          const st = bgStars[i];
+          const p = project(st.x, st.y, st.z);
+          if (!p || p.sx < -5 || p.sx > W + 5 || p.sy < -5 || p.sy > H + 5) continue;
+          ctx.globalAlpha = st.alpha;
+          ctx.fillStyle = st.color;
+          ctx.beginPath();
+          ctx.arc(p.sx, p.sy, st.size, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+
+        const { bodies, orbits } = buildScene(simTime);
+
+        // Draw orbits
+        for (let i = 0; i < orbits.length; i++) {
+          const o = orbits[i];
+          drawOrbit(o.pts, o.color, o.width, o.dashed);
+        }
+
+        // Draw luminous motion trails behind stars
+        for (let i = 0; i < bodies.length; i++) {
+          const b = bodies[i];
+          if (b.isDark && !darkRevealed) continue;
+          const rgb = b.isDark ? '167,139,250' : (currentSys === 'lds690' ? '255,112,78' : '255,214,130');
+          recordAndDrawTrail(b.label || ('b' + i), b, rgb);
+        }
+
+        // Depth-sort stars back-to-front
+        const sorted = bodies
+          .map(b => ({ b, p: project(b.x, b.y, b.z) }))
+          .filter(x => x.p)
+          .sort((a, b) => b.p.depth - a.p.depth);
+
+        const labelItems = [];
+        for (let i = 0; i < sorted.length; i++) {
+          const lbl = drawStar(sorted[i].b);
+          if (lbl) labelItems.push(lbl);
+        }
+        drawLabelsAvoidOverlap(labelItems);
+
+        requestAnimationFrame(frame);
+      }
+
+      // Allow URL hash deep-linking (#dark, #lds690, #quintuple)
+      const h = location.hash.replace('#', '');
+      selectSystem(SYSTEMS[h] ? h : 'quintuple');
+      requestAnimationFrame(frame);
+    })();
+  </script>
+</body>
+</html>
