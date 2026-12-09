@@ -1,7 +1,20 @@
-# planet-hunt: a TESS transit-search starter kit
+# planet-hunt: ESA Gaia DR4 Multi-Star / Dark-Companion Screening & NASA TESS Transit Pipeline
 
 Part of my AI-for-science work: [biology](https://github.com/rpinho/ai-biology) ·
-[math](https://github.com/rpinho/math-certificates) · [physics](https://github.com/rpinho/ai-physics)
+[math](https://github.com/rpinho/math-certificates) · [physics](https://github.com/rpinho/ai-physics) ·
+[Interactive 3D Orbit Explorer](https://rpinho.github.io/planet-hunt/)
+
+## December 2026: ESA Gaia DR4 Discoveries (Unrefereed Open-Science Candidates)
+
+Interactive 3D Keplerian explorer for all three systems: **[rpinho.github.io/planet-hunt](https://rpinho.github.io/planet-hunt/)**
+
+- **`SDSS J023012.18-010106.8` (429 ly):** Uncataloged 5-star `((Aa+Ab)+Ac)+(Ba+Bb)` hierarchical quintuple (`15.06 d` inner wobble nested inside a `3.82 yr` triple, paired with a `307 d` eccentric binary; `11.8x` Mardling & Aarseth stability margin; `0/500` quasar null-control FPR). [Code, TAP receipts & referee audit (`gaia-dr4-wave3-quintuple`)](https://github.com/rpinho/planet-hunt/tree/gaia-dr4-wave3-quintuple/gaia_dr4/wave3_quintuple) · [Independent Gaia DR4 DataLink verification by @EmptySpaceLab](https://github.com/rubleseth/gaia-dr4-quintuple-verification).
+- **`Gaia DR4 7785921009746688` (896 ly):** Dark `1.395 ± 0.058 M☉` compact companion candidate (`e = 0.7288`, `P = 1,761.2 d`, `fluxratio = 0.020`) orbiting a `1.12 M☉` G-star. [Code & referee audit (`gaia-dr4-wave6-ns-and-quintuple`)](https://github.com/rpinho/planet-hunt/tree/gaia-dr4-wave6-ns-and-quintuple/gaia_dr4/wave6_ns_and_quintuple).
+- **`LDS 690` (193 ly):** Five-star `(2+1)+2` red-dwarf quintuple previously cataloged as a 2-star visual pair. [Code & referee audit (`gaia-dr4-wave6-ns-and-quintuple`)](https://github.com/rpinho/planet-hunt/tree/gaia-dr4-wave6-ns-and-quintuple/gaia_dr4/wave6_ns_and_quintuple).
+
+---
+
+## NASA TESS Transit-Search Starter Kit
 
 A small, readable pipeline that searches public NASA TESS light curves for
 transiting planets, vets what it finds, checks it against the catalogs of known
