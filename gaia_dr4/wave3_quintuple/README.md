@@ -1,5 +1,7 @@
 # Gaia DR4 Wave 3 Discovery Release: Uncataloged 5-Star Hierarchical Quintuple `SDSS J023012.18-010106.8` (Plus Caveated Co-Headlines `WDS 21179+2630` & `EGGR 199`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24955318.svg)](https://doi.org/10.5281/zenodo.24955318)
+
 This repository directory contains the self-contained, refereed reproduction package and data receipts for the Gaia DR4 Wave 3 multi-star and white-dwarf astrometric/spectroscopic discovery release.
 
 ## Executive Summary
@@ -80,3 +82,7 @@ Uses only the Python 3 standard library (`urllib`, `json`, `math`) and queries t
 
 ## License
 Documentation and data receipts are released under **CC-BY-4.0**; `reproduce_w3.py` is released under the **MIT License**.
+
+## Citation
+
+> Pinho, R. (2026). *SDSS J023012.18-010106.8: An Uncataloged Hierarchical 5-Star Quintuple System ((Aa+Ab)+Ac)+(Ba+Bb) in Gaia DR4* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24955318 (Concept DOI: https://doi.org/10.5281/zenodo.24955317)
