@@ -1,5 +1,7 @@
 # DECam Archival Outer Solar System Recovery (`DISC1` and `2026 GM21`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25075231.svg)](https://doi.org/10.5281/zenodo.25075231)
+
 Independent raw-pixel search for high-inclination outer Solar System objects in archival Dark Energy Camera (DECam, Blanco 4 m, CTIO W84) exposures outside the standard DES footprint, using NOIRLab `nsc_dr2` source catalogs and direct FITS cutout verification.
 
 ## 1. `DISC1`: New 3-Opposition Scattered-Disk Object (`2015-2018`)
@@ -29,3 +31,7 @@ Independent raw-pixel search for high-inclination outer Solar System objects in 
 - [`REPORT_DEEP_NIGHT.md`](./REPORT_DEEP_NIGHT.md): initial off-ecliptic DECam sweep, null control, and synthetic injection-recovery benchmarks.
 - [`mpc_DISC1.obs`](./mpc_DISC1.obs) and [`mpc_DISC4_2026GM21.obs`](./mpc_DISC4_2026GM21.obs): 80-column MPC astrometry files (exposure-midpoint corrected `MJD_mid = MJD-OBS + EXPTIME / 172800`).
 - [`montage_DISC1_multiopp.png`](./montage_DISC1_multiopp.png) and [`montage_DISC4_2026GM21_multiopp.png`](./montage_DISC4_2026GM21_multiopp.png): raw FITS pixel montages across oppositions.
+
+## Citation
+
+> Pinho, R. (2026). *DECam Archival Off-Ecliptic Outer Solar System Discovery DISC1 (3-Opposition Scattered-Disk TNO, a = 72.09 AU) and 11.30-Year Precovery of 2026 GM21* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25075231 (Concept DOI: https://doi.org/10.5281/zenodo.25075230)
