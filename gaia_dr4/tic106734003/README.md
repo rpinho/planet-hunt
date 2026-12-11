@@ -1,5 +1,7 @@
 # Reproduction Package: Multi-Sector TESS Photometric Vetting of Gaia DR4 Exoplanet Candidate TIC 106734003 (Gaia-TROI-01147)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24941689.svg)](https://doi.org/10.5281/zenodo.24941689)
+
 **Author:** Ricardo Pinho (Independent Researcher)  
 **Target:** `TIC 106734003` / `Gaia DR4 5392615977420910336` (`Gaia-TROI-01147`, `2MASS J10422462-4034330`)  
 **ICRS Coordinates (J2000/Gaia DR4):** `RA = 160.602495°`, `Dec = -40.575822°`  
@@ -26,3 +28,7 @@
 - **Code (`*.py`):** MIT License.
 - **Data products, JSON receipts, and figures (`*.json`, `*.png`, `*.md`):** Creative Commons Attribution 4.0 International (CC-BY-4.0).
 - **AI-Assistance Disclosure:** AI coding and research tools assisted with data-processing scripts, transit-model fitting, and documentation drafting. The human author directed the investigation, verified all quantitative results and archival queries, and assumes full responsibility for the scientific content.
+
+## Citation
+
+> Pinho, R. (2026). *Multi-Sector TESS Photometric Vetting and Transit Modeling of Gaia DR4 Planet Candidate TIC 106734003 (Gaia-TROI-01147)* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24941689 (Concept DOI: https://doi.org/10.5281/zenodo.24941688)
