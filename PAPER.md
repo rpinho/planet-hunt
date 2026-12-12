@@ -72,6 +72,8 @@ _Source: [round4-tic259233660/vetting/round4_tic259233660_verdict.json](https://
 }
 ```
 
+**Seed sensitivity (2026-12-12).** A self-audit of our releases for random numbers reported as data ([agent-science-rng-self-audit](https://github.com/rpinho/agent-science-rng-self-audit)) re-ran this verdict's random-ephemeris nulls with three new seeds, at the example ephemeris in the script's docstring. The ephemeris behind the published run is not recorded, so the per-sector scatter test could not be reproduced as published. The detection SNR has no random step. At that ephemeris the SNR null std is 1.007–1.026 with a maximum of 3.2–3.7 and the calibrated SNR is 8.7–8.9, but the depth is 790 rather than 781 ppm and the observed sector χ²/dof is 2.10, which 0 of 300 null draws reach at each seed. Against the published 1.76, 3, 3, 0 and 4 of 300 draws reach it (largest fraction 4/300 ≈ 0.013). Both comparisons give a smaller p than the quoted "p ~ 0.017".
+
 ## False-positive probability rerun
 
 _Source: [round4-tic259233660/vetting/fpp_keck_2026-10-30/README.md](https://github.com/rpinho/planet-hunt/blob/round4-tic259233660/vetting/fpp_keck_2026-10-30/README.md)_
